@@ -279,6 +279,196 @@
       text-shadow: 0 1px 2px rgba(15, 23, 42, 0.25);
     }
 
+    /* Doorstep Fingerprinting Header Button */
+    .btn-doorstep {
+      position: relative;
+      background: #f8fafc;
+      color: #1a3150 !important;
+      padding: 11px 18px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 13.5px;
+      text-decoration: none;
+      border: 1.5px solid #cbd5e1;
+      overflow: hidden;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+    }
+    .btn-doorstep i {
+      color: #c9933b;
+      font-size: 14px;
+      transition: transform 0.3s ease;
+    }
+    .btn-doorstep:hover {
+      background: #1a3150;
+      border-color: #1a3150;
+      color: #ffffff !important;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(26, 49, 80, 0.16);
+    }
+    .btn-doorstep:hover i {
+      color: #f7d070;
+      transform: scale(1.15);
+    }
+
+    /* Prominent Dedicated Doorstep Fingerprinting Showcase Banner */
+    .doorstep-showcase-card {
+      margin-top: 50px;
+      background: linear-gradient(135deg, #0e1e33 0%, #172e4c 60%, #1e3b61 100%);
+      border-radius: 20px;
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 40px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 20px 50px rgba(12, 24, 42, 0.22);
+      color: #ffffff;
+    }
+    .doorstep-showcase-card::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 320px;
+      height: 320px;
+      background: radial-gradient(circle, rgba(101, 163, 220, 0.22) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .doorstep-badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 30px;
+      background: rgba(201, 147, 59, 0.16);
+      border: 1px solid rgba(201, 147, 59, 0.4);
+      color: #f7d070;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .doorstep-headline {
+      font-size: 32px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-bottom: 14px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .doorstep-summary {
+      font-size: 15px;
+      color: #cbd5e1;
+      line-height: 1.7;
+      margin-bottom: 28px;
+    }
+    .doorstep-highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .doorstep-hl-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .doorstep-hl-item i {
+      color: #65a3dc;
+      font-size: 18px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+    .doorstep-hl-item strong {
+      display: block;
+      color: #ffffff;
+      font-size: 14.5px;
+      margin-bottom: 2px;
+    }
+    .doorstep-hl-item span {
+      display: block;
+      color: #94a3b8;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+    .doorstep-action-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(12px);
+      border-radius: 16px;
+      padding: 36px 30px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+    .doorstep-icon-big {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #1a3150 0%, #3a7bc8 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 26px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(58, 123, 200, 0.35);
+    }
+    .doorstep-action-box h4 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+    .doorstep-action-box p {
+      font-size: 13.5px;
+      color: #cbd5e1;
+      margin-bottom: 22px;
+      line-height: 1.5;
+    }
+    .doorstep-primary-btn {
+      width: 100%;
+      justify-content: center;
+      padding: 13px 20px;
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+    .doorstep-phone-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: #94a3b8;
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+    .doorstep-phone-cta:hover {
+      color: #f7d070;
+    }
+    @media (max-width: 992px) {
+      .doorstep-showcase-card {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+        gap: 28px;
+      }
+      .doorstep-highlights-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .doorstep-headline {
+        font-size: 26px;
+      }
+    }
+
     /* HERO: Dynamic Cinematic Carousel Slider (with Clean White Contrast Overlay) */
         /* HERO: Dynamic Cinematic Carousel Slider */
     .hero-slider-section {
@@ -309,8 +499,8 @@
     .slide-overlay {
       position: absolute;
       top: 0; left: 0; width: 100%; height: 100%;
-      /* Brand Navy Harmonic Gradient */
-      background: linear-gradient(90deg, rgba(12, 24, 42, 0.88) 0%, rgba(12, 24, 42, 0.64) 52%, rgba(12, 24, 42, 0.22) 100%);
+      /* Brand Navy Harmonic Gradient with Enhanced Text Contrast */
+      background: linear-gradient(90deg, rgba(10, 20, 36, 0.94) 0%, rgba(10, 20, 36, 0.82) 48%, rgba(10, 20, 36, 0.46) 82%, rgba(10, 20, 36, 0.3) 100%);
     }
 
     .hero-slider-content {
@@ -388,7 +578,7 @@
       margin-bottom: 20px;
       font-family: 'Plus Jakarta Sans', sans-serif;
       color: #ffffff;
-      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
     }
     .accent-sub {
       color: #ffffff;
@@ -398,12 +588,12 @@
 
     .hero-subtext {
       font-size: 16px;
-      color: rgba(255, 255, 255, 0.88);
+      color: rgba(255, 255, 255, 0.94);
       line-height: 1.7;
       margin-bottom: 30px;
       max-width: 580px;
       font-weight: 400;
-      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
     }
 
     .hero-actions {
@@ -3742,8 +3932,12 @@
           </div>
         </li>
 
-        <!-- Inside Hamburger: Book Appointment Button -->
+        <!-- Inside Hamburger: Doorstep & Book Appointment Buttons -->
         <li class="mobile-drawer-cta-item">
+          <button class="mobile-cta-btn" onclick="openEnquiryModal('Doorstep Fingerprinting Service'); toggleMobileMenu();" style="background: rgba(26, 49, 80, 0.06); color: #1a3150; border: 1.5px solid #1a3150; margin-bottom: 10px;">
+            <span><i class="fa-solid fa-house-chimney-user" style="color: #c9933b; margin-right: 6px;"></i> Fingerprint Services at Your Doorstep</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
           <button class="mobile-cta-btn" onclick="openEnquiryModal(); toggleMobileMenu();">
             <span>Book Appointment</span>
             <i class="fa-solid fa-arrow-right"></i>
@@ -3752,6 +3946,12 @@
       </ul>
 
       <div class="header-right-actions">
+        <!-- Desktop Only Doorstep Fingerprinting CTA (Beside Book Appointment) -->
+        <button class="btn-doorstep desktop-only-action" onclick="openEnquiryModal('Doorstep Fingerprinting Service')" title="Fingerprint Services at Your Doorstep">
+          <i class="fa-solid fa-house-chimney-user"></i>
+          <span>Fingerprint Services at Your Doorstep</span>
+        </button>
+
         <!-- Desktop Only in Top Bar -->
         <button class="btn-header desktop-only-action" onclick="openEnquiryModal()">Book Appointment</button>
         
@@ -3886,12 +4086,12 @@
           We specialize in providing fingerprinting services for FINRA for corporate companies, NCLEX, Nursing, Physicians and US Medical Board Licenses as per IdentoGO requirements, Police Clearance Certificates (PCC) required by different countries like USA, RCMP clearance from Canada, Australia, United Kingdom, Singapore, Bahrain, Qatar, Hong Kong, Dubai UAE etc.
         </p>
 
-        <div class="story-card" data-cursor-text="Lab">
+        <div class="story-card" data-cursor-text="PrimeFPrint">
           <h4>Government &amp; Embassy Standards</h4>
           <p>Our technicians use original FBI FD-258 cards, specialized fingerprinting techniques, and archival smudge-free ink rolled prints that ensure zero rejection across global visa consulates.</p>
         </div>
 
-        <div class="story-card" data-cursor-text="Lab">
+        <div class="story-card" data-cursor-text="PrimeFPrint">
           <h4>Chain of Custody &amp; Absolute Discretion</h4>
           <p>Every piece of biometric evidence and questioned documentation is handled under strict legal non-disclosure protocols, ensuring 100% confidentiality.</p>
         </div>
@@ -3926,7 +4126,7 @@
               <h3>Police Clearance Certificate (PCC)</h3>
             </a>
             <p>
-              Official certified ink-and-roll fingerprinting and court-admissible forensic documentation for international visas, permanent residency (PR), and police clearances across USA, Canada, UK, Australia, Singapore &amp; UAE.
+              Official Certified Ink and Roll Fingerprinting and Police Clearance Certificates for International visas, Permanent Residency (PR) across USA, Canada, UK, Australia, Singapore &amp; UAE.
             </p>
             <ul class="service-bullet-list" style="margin-bottom: 0;">
               <li><i class="fa-solid fa-circle-check"></i> Authentic FBI FD-258 &amp; RCMP C-216C Formats in Stock</li>
@@ -3954,7 +4154,7 @@
           </a>
           <div class="service-box-body">
             <div class="service-meta-strip">
-              <span><i class="fa-regular fa-clock"></i> 15-20 Min In-Lab</span>
+              <span><i class="fa-regular fa-clock"></i> 15-20 Min At Location</span>
               <span><i class="fa-solid fa-truck-fast"></i> US Courier Tracking</span>
             </div>
             <a href="service_finra.html" class="service-title-link">
@@ -3964,9 +4164,9 @@
               Specialized statutory background check fingerprinting on official Sterling approved FINRA cards under FINRA guidelines and SEC Rule 17f-2 for FINRA member broker-dealers, investment advisors, funding entities, and offshore financial IT contractors.
             </p>
             <ul class="service-bullet-list" style="margin-bottom: 0;">
-              <li><i class="fa-solid fa-circle-check"></i> Official FINRA Forms Approved by Sterling in Stock</li>
+              <li><i class="fa-solid fa-circle-check"></i> Genuine FINRA-Approved Fingerprint Cards in Stock</li>
               <li><i class="fa-solid fa-circle-check"></i> Fast-Track Corporate Batches &amp; Individual Slots</li>
-              <li><i class="fa-solid fa-circle-check"></i> Complete Non-Disclosure Agreement (NDA) Protection</li>
+              <li><i class="fa-solid fa-circle-check"></i> Your Data, Our Priority: 100% Confidentiality &amp; Security</li>
             </ul>
             <div class="service-card-footer">
               <a href="service_finra.html" class="btn-primary btn-service-view-more">
@@ -3975,6 +4175,67 @@
               </a>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dedicated Doorstep Fingerprinting Showcase Banner -->
+    <div class="doorstep-showcase-card reveal-on-scroll">
+      <div class="doorstep-content-col">
+        <div class="doorstep-badge-pill">
+          <i class="fa-solid fa-house-chimney-user"></i>
+          <span>Hyderabad Mobile On-Site Service</span>
+        </div>
+        <h3 class="doorstep-headline">Fingerprint Services at Your Doorstep</h3>
+        <p class="doorstep-summary">
+          Cannot visit our location in person? Our certified forensic specialists bring official consular card kits and archival inking stations directly to your residence or corporate office anywhere across Hyderabad and Secunderabad.
+        </p>
+        <div class="doorstep-highlights-grid">
+          <div class="doorstep-hl-item">
+            <i class="fa-solid fa-user-shield"></i>
+            <div>
+              <strong>Senior Citizens &amp; VIPs</strong>
+              <span>Comfortable in-home appointments with priority scheduling</span>
+            </div>
+          </div>
+          <div class="doorstep-hl-item">
+            <i class="fa-solid fa-building"></i>
+            <div>
+              <strong>Corporate Batches</strong>
+              <span>On-site bulk onboarding for IT firms &amp; financial brokerages</span>
+            </div>
+          </div>
+          <div class="doorstep-hl-item">
+            <i class="fa-solid fa-certificate"></i>
+            <div>
+              <strong>Authentic Official Cards</strong>
+              <span>FBI FD-258, RCMP, FINRA &amp; international forms brought on-site</span>
+            </div>
+          </div>
+          <div class="doorstep-hl-item">
+            <i class="fa-solid fa-shield-check"></i>
+            <div>
+              <strong>Zero Smudge Guarantee</strong>
+              <span>100% consular acceptance or complimentary re-rolling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="doorstep-action-col">
+        <div class="doorstep-action-box">
+          <div class="doorstep-icon-big">
+            <i class="fa-solid fa-truck-fast"></i>
+          </div>
+          <h4>Request a Doorstep Visit</h4>
+          <p>Book your preferred home or office slot with our mobile forensic team.</p>
+          <button type="button" class="btn-primary doorstep-primary-btn" onclick="openEnquiryModal('Doorstep Fingerprinting Service')">
+            <span>Book Doorstep Visit</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+          <a href="tel:+919441821998" class="doorstep-phone-cta">
+            <i class="fa-solid fa-phone"></i>
+            <span>Helpline: +91 94418 21998</span>
+          </a>
         </div>
       </div>
     </div>
@@ -3992,7 +4253,7 @@
       <div class="feature-tile reveal-on-scroll">
         <div class="feature-icon-circle"><i class="fa-solid fa-award"></i></div>
         <h4>8+ Years Expertise</h4>
-        <p>Supervised by Former Government and Senior Forensic Crime Laboratory Specialists.</p>
+        <p>Supervised by Former Government and Senior Forensic Crime Specialists.</p>
       </div>
       <div class="feature-tile reveal-on-scroll">
         <div class="feature-icon-circle"><i class="fa-solid fa-check-double"></i></div>
@@ -4799,7 +5060,7 @@
     <div class="faq-wrapper reveal-stagger">
       <div class="faq-block reveal-on-scroll">
         <button class="faq-trigger" onclick="toggleFaq(this)">
-          Is prior appointment necessary before visiting the lab?
+          Is prior appointment necessary before visiting our location?
           <i class="fa-solid fa-plus"></i>
         </button>
         <div class="faq-body">
@@ -4813,7 +5074,7 @@
           <i class="fa-solid fa-plus"></i>
         </button>
         <div class="faq-body">
-          No. We maintain fresh, original stock of official FBI FD-258 cards, Canadian RCMP forms, Singapore PCC formats, and standard consular sheets in our laboratory.
+          No. We maintain fresh, original stock of official FBI FD-258 cards, Canadian RCMP forms, Singapore PCC formats, and standard consular sheets at our location.
         </div>
       </div>
 
@@ -4844,7 +5105,7 @@
     <div class="section-head reveal-on-scroll">
       <span class="tag-badge">Get In Touch</span>
       <h2 class="section-title">Schedule an In-Person or Telephonic Consultation</h2>
-      <p class="section-desc">Visit our laboratory for a personal consultation or connect with our Experts through a scheduled phone call to discuss your requirements.</p>
+      <p class="section-desc">Visit our location for a personal consultation or connect with our Experts through a scheduled phone call to discuss your requirements.</p>
     </div>
 
     <div class="contact-container reveal-scale">
@@ -5072,7 +5333,7 @@
       {
         pill: "FBI FD-258 &bull; RCMP Canada &bull; 8+ Years Heritage",
         title: "High-Security Clearances.<br><span class='accent-sub'>Zero-Rejection Heritage.</span>",
-        desc: "Court-admissible FBI CJIS and Canadian RCMP cards backed by senior crime laboratory supervision and international acceptance."
+        desc: "Court-admissible FBI CJIS and Canadian RCMP cards backed by senior crime specialists supervision and international acceptance."
       }
     ];
 
@@ -5158,7 +5419,7 @@
       { name: "Lebanon (Judicial Record)", coords: [33.8938, 35.5018], region: "gulf" },
       { name: "Afghanistan (Consular Clearance)", coords: [34.5553, 69.2075], region: "asia" },
       { name: "Jamaica (Police Clearance)", coords: [17.9712, -76.7928], region: "americas" },
-      { name: "PrimeFPrint Forensic Lab (Hyderabad, India)", coords: [17.4123, 78.3847], region: "hub" }
+      { name: "PrimeFPrint Forensic Location (Hyderabad, India)", coords: [17.4123, 78.3847], region: "hub" }
     ];
 
     const regionConfig = {
