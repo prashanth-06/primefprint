@@ -3293,6 +3293,19 @@
       display: block;
       transition: opacity 0.28s ease, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
     }
+    .ink-media-frame.is-seal-contain {
+      background: #ffffff;
+    }
+    .ink-media-frame.is-seal-contain img {
+      object-fit: contain;
+      padding: 14px 22px;
+    }
+    .ink-media-frame.is-seal-contain .ink-media-gradient {
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0) 65%, rgba(15, 23, 42, 0.08) 100%);
+    }
+    .ink-media-frame.is-seal-contain .ink-media-chip {
+      border: 1px solid #e2e8f0;
+    }
     .ink-spotlight-panel:hover .ink-media-frame img {
       transform: scale(1.04);
     }
@@ -4352,8 +4365,8 @@
     <div class="spec-hub-grid reveal-on-scroll">
       <!-- Left Sticky Editorial Photography & Dossier Card -->
       <div class="ink-spotlight-panel" id="specConsolePanel">
-        <div class="ink-media-frame">
-          <img id="specSpotImg" src="images/pcc_hero.jpg" alt="Certified Ink-and-Roll Fingerprinting &amp; Consular Verification">
+        <div class="ink-media-frame is-seal-contain" id="specMediaFrame">
+          <img id="specSpotImg" src="images/pcc-image-new.jpeg" alt="Police Clearance Certificate (PCC) Official Consular Verification">
           <div class="ink-media-gradient"></div>
           <span class="ink-media-counter" id="specIndexTag">01 / 08</span>
           <span class="ink-media-chip" id="specSpotChip">
@@ -6063,7 +6076,8 @@
       {
         tag: "Consular & Immigration Standard",
         chip: "Archival Ink & Roll",
-        img: "images/pcc_hero.jpg",
+        img: "images/pcc-image-new.jpeg",
+        contain: true,
         category: "pcc",
         title: "Police Clearance Certificate (PCC)",
         desc: "Certified Consular Clearance for Immigration, Visas and PR"
@@ -6151,6 +6165,7 @@
       const progressFill = document.getElementById('specProgressFill');
       const spotlightBox = document.getElementById('specSpotlightBox');
       const spotImg = document.getElementById('specSpotImg');
+      const mediaFrame = document.getElementById('specMediaFrame');
       const spotChip = document.getElementById('specSpotChip');
       const tagEl = document.getElementById('specActiveTag');
       const titleEl = document.getElementById('specActiveTitle');
@@ -6171,6 +6186,9 @@
           tagEl.innerHTML = '<i class="fa-solid fa-award"></i><span>' + item.tag + '</span>';
           titleEl.textContent = item.title;
           descEl.textContent = item.desc;
+          if (mediaFrame) {
+            mediaFrame.classList.toggle('is-seal-contain', Boolean(item.contain));
+          }
           if (spotImg && spotImg.getAttribute('src') !== item.img) {
             spotImg.setAttribute('src', item.img);
             spotImg.setAttribute('alt', item.title);
