@@ -279,44 +279,6 @@
       text-shadow: 0 1px 2px rgba(15, 23, 42, 0.25);
     }
 
-    /* Doorstep Fingerprinting Header Button */
-    .btn-doorstep {
-      position: relative;
-      background: #f8fafc;
-      color: #1a3150 !important;
-      padding: 11px 18px;
-      border-radius: 9px;
-      font-weight: 700;
-      font-size: 13.5px;
-      text-decoration: none;
-      border: 1.5px solid #cbd5e1;
-      overflow: hidden;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      white-space: nowrap;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
-    }
-    .btn-doorstep i {
-      color: #c9933b;
-      font-size: 14px;
-      transition: transform 0.3s ease;
-    }
-    .btn-doorstep:hover {
-      background: #1a3150;
-      border-color: #1a3150;
-      color: #ffffff !important;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(26, 49, 80, 0.16);
-    }
-    .btn-doorstep:hover i {
-      color: #f7d070;
-      transform: scale(1.15);
-    }
-
     /* Prominent Dedicated Doorstep Fingerprinting Showcase Banner */
     .doorstep-showcase-card {
       margin-top: 50px;
@@ -3241,402 +3203,489 @@
     }
 
 
-    /* ============================================================
-       BIOMETRIC LIVE FINGERPRINT SCANNER SECTION (VIDEO STAGE)
-       ============================================================ */
-    
     /* ==========================================================================
-       HIGH-CONTRAST BIOMETRIC LIVE SCANNER SECTION (AUTHENTIC FORENSIC THUMBPRINT)
+       BESPOKE INTERACTIVE SPLIT FORENSIC SPECIALIZATION HUB (ORIGINAL LAYOUT)
        ========================================================================== */
-    .scanner-showcase-section {
-      background: radial-gradient(circle at 50% 0%, #f0f9ff 0%, #ffffff 60%, #f8fafc 100%);
+    .spec-hub-section {
+      background:
+        radial-gradient(ellipse 60% 50% at 15% 15%, rgba(107, 157, 210, 0.1) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 45% at 88% 85%, rgba(26, 49, 80, 0.06) 0%, transparent 60%),
+        linear-gradient(180deg, #f8fafc 0%, #ffffff 55%, #f8fafc 100%);
       padding: 100px 5%;
       position: relative;
-      overflow: hidden;
+      overflow-x: clip;
       border-top: 1px solid #e2e8f0;
       border-bottom: 1px solid #e2e8f0;
     }
-    .scanner-showcase-container {
+
+    .spec-hub-grid {
       max-width: 1320px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1fr 420px 1fr;
-      gap: 38px;
-      align-items: center;
+      grid-template-columns: 420px 1fr;
+      gap: 34px;
+      align-items: start;
       position: relative;
     }
 
-    /* High-Contrast Flanking Service Cards */
-    .scanner-tags-col {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      z-index: 10;
-    }
-    .scanner-service-card {
-      background: #ffffff;
-      border: 1px solid #cbd5e1;
-      border-left: 5px solid #1A3150;
-      border-radius: 14px;
-      padding: 18px 22px;
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      position: relative;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
-      cursor: default;
-    }
-    .scanner-service-card:hover {
-      background: #ffffff;
-      transform: translateY(-4px) scale(1.01);
-      border-color: #6B9DD2;
-      border-left: 5px solid #6B9DD2;
-      box-shadow: 0 14px 30px rgba(107, 157, 210, 0.22);
-    }
-    .scanner-service-card .card-tag-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #e0f2fe 0%, #dbe6f1 100%);
-      border: 1px solid #8ebbe8;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #1a3150;
-      font-size: 20px;
-      flex-shrink: 0;
-      transition: all 0.3s;
-      box-shadow: 0 2px 8px rgba(2, 132, 199, 0.15);
-    }
-    .scanner-service-card:hover .card-tag-icon {
-      background: linear-gradient(135deg, #1A3150 0%, #13253d 100%);
+    /* Left Sticky Executive Inspection Console */
+    .spec-console-panel {
+      background: linear-gradient(155deg, #0b182b 0%, #132846 62%, #19365d 100%);
+      border-radius: 24px;
+      padding: 28px;
       color: #ffffff;
-      border-color: #1a3150;
-      transform: scale(1.08) rotate(3deg);
-      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.35);
-    }
-    .scanner-service-card h4 {
-      font-size: 15.5px;
-      font-weight: 700;
-      color: #0f172a;
-      margin-bottom: 4px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      letter-spacing: -0.2px;
-    }
-    .scanner-service-card p {
-      font-size: 13px;
-      color: #475569;
-      line-height: 1.45;
-      margin: 0;
-      font-weight: 500;
-    }
-
-    /* Center Biometric Live Scanning Video Stage */
-    .scanner-center-stage {
-      display: flex;
-      justify-content: center;
-      position: relative;
-      z-index: 20;
-    }
-    /* Pristine Consular Optical Glass Scanner Viewport (Harmonious Light Theme) */
-        /* Refined Deep Sapphire Biometric Scanner Viewport (Decreased Contrast, Soft Luminous Navy) */
-    .scanner-viewport {
-      width: 100%;
-      max-width: 400px;
-      height: 520px;
-      background: radial-gradient(circle at 50% 45%, #132743 0%, #0d1b2e 65%, #081322 100%);
-      border: 2px solid #13253d;
-      border-radius: 26px;
-      position: relative;
+      position: sticky;
+      top: 96px;
+      border: 1px solid rgba(107, 157, 210, 0.28);
+      box-shadow: 0 24px 55px rgba(10, 22, 42, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.1);
       overflow: hidden;
-      box-shadow: 0 20px 50px rgba(8, 19, 34, 0.35), 0 0 35px rgba(2, 132, 199, 0.18);
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 18px;
+      gap: 20px;
     }
-
-    /* Soft Consular Cyan HUD Corner Brackets */
-    .hud-corner {
+    .spec-console-panel::before {
+      content: '';
       position: absolute;
-      width: 24px;
-      height: 24px;
-      border: 2px solid #6B9DD2;
+      top: -90px;
+      right: -90px;
+      width: 240px;
+      height: 240px;
+      background: radial-gradient(circle, rgba(107, 157, 210, 0.24) 0%, transparent 70%);
       pointer-events: none;
-      z-index: 18;
-      opacity: 0.85;
     }
-    .corner-top-left { top: 14px; left: 14px; border-right: none; border-bottom: none; border-radius: 5px 0 0 0; }
-    .corner-top-right { top: 14px; right: 14px; border-left: none; border-bottom: none; border-radius: 0 5px 0 0; }
-    .corner-bottom-left { bottom: 44px; left: 14px; border-right: none; border-top: none; border-radius: 0 0 0 5px; }
-    .corner-bottom-right { bottom: 44px; right: 14px; border-left: none; border-top: none; border-radius: 0 0 5px 0; }
 
-    /* Top HUD Status Bar (Soft Frosted Slate) */
-    .scanner-hud-bar {
+    .spec-console-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      z-index: 25;
       position: relative;
-      background: rgba(13, 27, 46, 0.82);
-      padding: 7px 14px;
-      border-radius: 30px;
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      backdrop-filter: blur(10px);
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      z-index: 2;
     }
-    .hud-rec-dot {
+    .spec-console-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(107, 157, 210, 0.35);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #dbeafe;
+    }
+    .spec-pulse-dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: #ef4444;
-      box-shadow: 0 0 8px rgba(239, 68, 68, 0.7);
-      animation: hudPulse 1.4s infinite;
-      display: inline-block;
-      margin-right: 7px;
+      background: #38bdf8;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.9);
+      animation: specDotPulse 2s ease-in-out infinite;
     }
-    @keyframes hudPulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.3; transform: scale(0.85); }
+    @keyframes specDotPulse {
+      0%, 100% { transform: scale(0.9); opacity: 0.7; }
+      50% { transform: scale(1.25); opacity: 1; }
     }
-    .hud-rec-text {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1.1px;
-      color: #f1f5f9;
+    .spec-console-counter {
       font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-    .hud-cjis-badge {
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
-      color: #8ebbe8;
-      background: rgba(2, 132, 199, 0.22);
-      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #93c5fd;
+      background: rgba(15, 23, 42, 0.45);
+      padding: 5px 12px;
       border-radius: 20px;
-      border: 1px solid rgba(56, 189, 248, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    /* Sub-header Live Telemetry Readout */
-    .scanner-telemetry-bar {
-      position: absolute;
-      top: 60px;
-      left: 18px;
-      right: 18px;
+    /* Circular Biometric Optical Lens Stage */
+    .spec-lens-stage {
+      position: relative;
       display: flex;
-      justify-content: space-between;
-      font-family: 'Inter', monospace;
-      font-size: 9.5px;
-      color: #8ebbe8;
-      letter-spacing: 0.8px;
-      z-index: 15;
-      text-transform: uppercase;
-      font-weight: 600;
-      opacity: 0.85;
+      flex-direction: column;
+      align-items: center;
+      padding: 14px 0 6px;
+      z-index: 2;
     }
-
-    /* Soft Biometric Optical Grid & Sonar Reticle */
-    .scanner-grid-overlay {
-      position: absolute;
-      top: 0; left: 0; width: 100%; height: 100%;
-      background-image: 
-        linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
-      background-size: 24px 24px;
-      pointer-events: none;
-      z-index: 4;
-    }
-    .scanner-sonar-circle {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 280px;
-      height: 280px;
-      border: 1px dashed rgba(56, 189, 248, 0.15);
+    .spec-optical-ring {
+      position: relative;
+      width: 196px;
+      height: 196px;
       border-radius: 50%;
-      pointer-events: none;
-      z-index: 4;
-      animation: sonarSpin 20s linear infinite;
-    }
-    @keyframes sonarSpin {
-      from { transform: translate(-50%, -50%) rotate(0deg); }
-      to { transform: translate(-50%, -50%) rotate(360deg); }
-    }
-
-    /* Real Authentic Thumb Impression (Soft Contrast, Luminous Cyan-Sapphire) */
-    .fingerprint-wrapper {
-      position: absolute;
-      top: 45%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 220px;
-      height: 260px;
+      background: radial-gradient(circle at center, rgba(16, 37, 68, 0.95) 0%, rgba(8, 19, 34, 0.98) 100%);
+      border: 2px solid rgba(107, 157, 210, 0.42);
+      box-shadow: 0 0 40px rgba(56, 189, 248, 0.16), inset 0 0 28px rgba(107, 157, 210, 0.15);
       display: flex;
       align-items: center;
       justify-content: center;
-      z-index: 6;
-      border-radius: 18px;
-      overflow: visible;
+      overflow: hidden;
+    }
+    .spec-optical-ring::before {
+      content: '';
+      position: absolute;
+      inset: 8px;
+      border-radius: 50%;
+      border: 1px dashed rgba(147, 197, 253, 0.35);
+      animation: specReticleSpin 28s linear infinite;
       pointer-events: none;
     }
-    .real-thumb-img {
-      width: 100%;
-      height: 100%;
+    @keyframes specReticleSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .spec-optical-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(107, 157, 210, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(107, 157, 210, 0.08) 1px, transparent 1px);
+      background-size: 18px 18px;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .spec-thumb-img {
+      width: 124px;
+      height: 148px;
       object-fit: contain;
       mix-blend-mode: screen;
-      /* Softened contrast: gentle brightness and warm cyan glow without harsh pixel clipping */
-      filter: brightness(1.05) contrast(1.15) drop-shadow(0 0 12px rgba(56, 189, 248, 0.35));
-      mask-image: radial-gradient(ellipse 70% 80% at 50% 50%, black 50%, transparent 100%);
-      -webkit-mask-image: radial-gradient(ellipse 70% 80% at 50% 50%, black 50%, transparent 100%);
-      transition: all 0.3s;
-      animation: thumbBreathSoft 4s ease-in-out infinite alternate;
+      filter: brightness(1.08) contrast(1.18) drop-shadow(0 0 14px rgba(56, 189, 248, 0.4));
+      mask-image: radial-gradient(ellipse 68% 76% at 50% 50%, black 50%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 68% 76% at 50% 50%, black 50%, transparent 100%);
+      animation: specThumbBreath 4s ease-in-out infinite alternate;
+      position: relative;
+      z-index: 2;
     }
-    @keyframes thumbBreathSoft {
-      0% { filter: brightness(1.0) contrast(1.1) drop-shadow(0 0 8px rgba(56, 189, 248, 0.25)); transform: scale(0.98); }
-      100% { filter: brightness(1.1) contrast(1.2) drop-shadow(0 0 16px rgba(56, 189, 248, 0.45)); transform: scale(1.02); }
+    @keyframes specThumbBreath {
+      0% { transform: scale(0.98); opacity: 0.9; }
+      100% { transform: scale(1.03); opacity: 1; }
     }
-
-    /* Soft Cyan Laser Scanning Beam */
-    .scanner-laser-bar {
+    .spec-laser-sweep {
       position: absolute;
-      left: 0;
-      width: 100%;
-      height: 3px;
-      z-index: 14;
-      animation: laserTravel 3.2s ease-in-out infinite alternate;
+      left: 10%;
+      width: 80%;
+      height: 2.5px;
+      background: linear-gradient(90deg, transparent 0%, #60a5fa 25%, #e0f2fe 50%, #60a5fa 75%, transparent 100%);
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.8), 0 -10px 18px rgba(56, 189, 248, 0.25);
+      z-index: 4;
+      animation: specLaserSweep 3.2s ease-in-out infinite alternate;
       pointer-events: none;
     }
-    @keyframes laserTravel {
-      0% {
-        top: 90px;
-      }
-      100% {
-        top: 365px;
-      }
-    }
-    .laser-light-beam {
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(90deg, transparent 0%, #1A3150 20%, #8ebbe8 50%, #1A3150 80%, transparent 100%);
-      box-shadow: 0 0 10px rgba(56, 189, 248, 0.5), 0 0 20px rgba(2, 132, 199, 0.3);
-    }
-    .laser-trail-glow {
-      position: absolute;
-      top: -32px;
-      left: 0;
-      width: 100%;
-      height: 32px;
-      background: linear-gradient(0deg, rgba(2, 132, 199, 0.18) 0%, transparent 100%);
+    @keyframes specLaserSweep {
+      0% { top: 24px; }
+      100% { top: 168px; }
     }
 
-    /* Bottom HUD Metrics Overlay (Soft Frosted Slate) */
-    .scanner-hud-bottom {
+    .spec-telemetry-row {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      z-index: 25;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+    .spec-tele-chip {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 4px 10px;
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .spec-tele-chip i {
+      color: #60a5fa;
+      font-size: 10px;
+    }
+
+    /* Dynamic Spotlight Box inside Left Console */
+    .spec-spotlight-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(12px);
+      border-radius: 18px;
+      padding: 22px;
       position: relative;
-      background: rgba(13, 27, 46, 0.85);
-      padding: 7px 14px;
-      border-radius: 14px;
-      border: 1px solid rgba(56, 189, 248, 0.2);
-      backdrop-filter: blur(10px);
+      z-index: 2;
+      transition: opacity 0.24s ease, transform 0.24s ease;
+    }
+    .spec-spotlight-box.is-switching {
+      opacity: 0.35;
+      transform: translateY(4px);
+    }
+    .spec-spot-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: #f7d070;
       margin-bottom: 8px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
     }
-    .hud-metric .metric-label {
-      display: block;
-      font-size: 9.5px;
-      color: #94a3b8;
-      letter-spacing: 1px;
-      font-weight: 700;
-    }
-    .hud-metric .metric-val {
-      font-size: 12px;
-      font-weight: 700;
-      color: #f1f5f9;
+    .spec-spotlight-box h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 10px;
       font-family: 'Plus Jakarta Sans', sans-serif;
     }
+    .spec-spotlight-box p {
+      font-size: 13.5px;
+      color: #cbd5e1;
+      line-height: 1.65;
+      margin-bottom: 18px;
+      min-height: 66px;
+    }
+    .spec-spot-cta {
+      width: 100%;
+      padding: 12px 18px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+      color: #1a3150;
+      font-size: 14px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+    }
+    .spec-spot-cta:hover {
+      background: linear-gradient(135deg, #65a3dc 0%, #3a7bc8 100%);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(58, 123, 200, 0.4);
+    }
 
-    /* Video Player Style Controls Bar (Soft Dark Theme) */
-    .scanner-video-controls {
+    /* Console Controls Bar */
+    .spec-console-footer {
       display: flex;
       align-items: center;
       gap: 12px;
-      background: rgba(10, 21, 38, 0.9);
-      padding: 9px 14px;
-      border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      z-index: 25;
       position: relative;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+      z-index: 2;
+      padding-top: 2px;
     }
-    .scanner-control-btn {
-      background: rgba(2, 132, 199, 0.25);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: #8ebbe8;
+    .spec-ctrl-btn {
       width: 32px;
       height: 32px;
       border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #dbeafe;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
       cursor: pointer;
+      transition: all 0.22s ease;
+      flex-shrink: 0;
+    }
+    .spec-ctrl-btn:hover {
+      background: #3a7bc8;
+      border-color: #65a3dc;
+      color: #ffffff;
+      transform: scale(1.08);
+    }
+    .spec-progress-track {
+      flex: 1;
+      height: 4px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+    }
+    .spec-progress-fill {
+      width: 12.5%;
+      height: 100%;
+      background: linear-gradient(90deg, #60a5fa 0%, #38bdf8 100%);
+      border-radius: 10px;
+      transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Right Column: Interactive 2x4 Executive Specialization Matrix */
+    .spec-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .spec-card {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 22px 24px;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: all 0.34s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .spec-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3.5px;
+      background: linear-gradient(90deg, #1a3150 0%, #6B9DD2 100%);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .spec-card:hover,
+    .spec-card.is-active {
+      transform: translateY(-4px);
+      border-color: #6B9DD2;
+      background: linear-gradient(180deg, #ffffff 0%, #f4f8fd 100%);
+      box-shadow: 0 16px 36px rgba(26, 49, 80, 0.11);
+    }
+    .spec-card:hover::before,
+    .spec-card.is-active::before {
+      transform: scaleX(1);
+    }
+
+    .spec-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .spec-card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+      border: 1px solid #bfdbfe;
+      color: #1a3150;
+      font-size: 19px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 13px;
-      transition: all 0.25s;
+      transition: all 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+      flex-shrink: 0;
     }
-    .scanner-control-btn:hover {
-      background: #1A3150;
+    .spec-card:hover .spec-card-icon,
+    .spec-card.is-active .spec-card-icon {
+      background: linear-gradient(135deg, #1a3150 0%, #2a4d7d 100%);
+      border-color: #1a3150;
       color: #ffffff;
-      box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
-      transform: scale(1.08);
+      transform: scale(1.06);
+      box-shadow: 0 8px 18px rgba(26, 49, 80, 0.25);
     }
-    .scanner-timeline {
-      flex: 1;
-      height: 5px;
-      background: rgba(255, 255, 255, 0.15);
-      border-radius: 10px;
-      overflow: hidden;
-      position: relative;
-    }
-    .scanner-timeline-bar {
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(90deg, #1A3150 0%, #6B9DD2 100%);
-      transform-origin: left;
-      animation: timelineLoop 3.2s linear infinite alternate;
-    }
-    @keyframes timelineLoop {
-      0% { transform: scaleX(0.08); }
-      100% { transform: scaleX(1); }
-    }
-    .scanner-duration {
-      font-size: 11px;
+    .spec-card-num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
       color: #94a3b8;
-      font-family: 'Inter', monospace;
+      letter-spacing: 0.6px;
+      transition: color 0.25s ease;
+    }
+    .spec-card:hover .spec-card-num,
+    .spec-card.is-active .spec-card-num {
+      color: #3a7bc8;
+    }
+
+    .spec-card-body h4 {
+      font-size: 16.5px;
       font-weight: 700;
-      letter-spacing: 0.5px;
+      color: #0f172a;
+      line-height: 1.35;
+      margin-bottom: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      transition: color 0.25s ease;
+    }
+    .spec-card:hover .spec-card-body h4,
+    .spec-card.is-active .spec-card-body h4 {
+      color: #1a3150;
+    }
+    .spec-card-body p {
+      font-size: 13.5px;
+      color: #475569;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .spec-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid #f1f5f9;
+      font-size: 12px;
+      font-weight: 700;
+      color: #64748b;
+      transition: color 0.25s ease;
+    }
+    .spec-card-foot span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .spec-card-foot i.spec-arrow {
+      opacity: 0.5;
+      transform: translateX(0);
+      transition: all 0.25s ease;
+    }
+    .spec-card:hover .spec-card-foot,
+    .spec-card.is-active .spec-card-foot {
+      color: #1a3150;
+      border-top-color: #dbeafe;
+    }
+    .spec-card:hover .spec-card-foot i.spec-arrow,
+    .spec-card.is-active .spec-card-foot i.spec-arrow {
+      opacity: 1;
+      color: #3a7bc8;
+      transform: translateX(4px);
+    }
+
+    @media (max-width: 1120px) {
+      .spec-hub-grid {
+        grid-template-columns: 360px 1fr;
+        gap: 24px;
+      }
+      .spec-cards-grid {
+        gap: 14px;
+      }
     }
 
     @media (max-width: 992px) {
-      .scanner-showcase-container {
+      .spec-hub-section {
+        padding: 70px 5%;
+      }
+      .spec-hub-grid {
         grid-template-columns: 1fr;
         gap: 28px;
       }
-      .scanner-tags-col.left-tags {
-        order: 2;
+      .spec-console-panel {
+        position: relative;
+        top: 0;
+        max-width: 560px;
+        margin: 0 auto;
+        width: 100%;
       }
-      .scanner-center-stage {
-        order: 1;
+    }
+
+    @media (max-width: 640px) {
+      .spec-cards-grid {
+        grid-template-columns: 1fr;
       }
-      .scanner-tags-col.right-tags {
-        order: 3;
+      .spec-console-panel {
+        padding: 22px 18px;
       }
-      .scanner-viewport {
-        max-width: 350px;
-        height: 480px;
+      .spec-spotlight-box p {
+        min-height: auto;
       }
     }
 
@@ -3965,12 +4014,8 @@
           </div>
         </li>
 
-        <!-- Inside Hamburger: Doorstep & Book Appointment Buttons -->
+        <!-- Inside Hamburger: Book Appointment Button -->
         <li class="mobile-drawer-cta-item">
-          <button class="mobile-cta-btn" onclick="openEnquiryModal('Doorstep Fingerprinting Service'); toggleMobileMenu();" style="background: rgba(26, 49, 80, 0.06); color: #1a3150; border: 1.5px solid #1a3150; margin-bottom: 10px;">
-            <span><i class="fa-solid fa-house-chimney-user" style="color: #c9933b; margin-right: 6px;"></i> Fingerprint Services at Your Doorstep</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </button>
           <button class="mobile-cta-btn" onclick="openEnquiryModal(); toggleMobileMenu();">
             <span>Book Appointment</span>
             <i class="fa-solid fa-arrow-right"></i>
@@ -3979,12 +4024,6 @@
       </ul>
 
       <div class="header-right-actions">
-        <!-- Desktop Only Doorstep Fingerprinting CTA (Beside Book Appointment) -->
-        <button class="btn-doorstep desktop-only-action" onclick="openEnquiryModal('Doorstep Fingerprinting Service')" title="Fingerprint Services at Your Doorstep">
-          <i class="fa-solid fa-house-chimney-user"></i>
-          <span>Fingerprint Services at Your Doorstep</span>
-        </button>
-
         <!-- Desktop Only in Top Bar -->
         <button class="btn-header desktop-only-action" onclick="openEnquiryModal()">Book Appointment</button>
         
@@ -4306,146 +4345,214 @@
     </div>
   </section>
 
-    <!-- Biometric Live Fingerprint Scanner Section (High Contrast Real Thumb Impression) -->
-  <section class="scanner-showcase-section" id="biometric-scanner">
+  <!-- Bespoke Interactive Split Forensic Specialization Hub -->
+  <section class="spec-hub-section" id="biometric-scanner">
     <div class="section-head reveal-on-scroll">
       <span class="tag-badge">Certified Biometrics</span>
       <h2 class="section-title">We Are Specialized in Ink and Roll Fingerprinting and PCC Services For</h2>
       <p class="section-desc">Court admissible Ink rolled Impressions in accordance with the requirements of International Consulates and Federal Agencies.</p>
     </div>
 
-    <div class="scanner-showcase-container reveal-scale">
-      <!-- Left Service Badges Column (High Contrast) -->
-      <div class="scanner-tags-col left-tags reveal-left">
-        <div class="scanner-service-card">
-          <div class="card-tag-icon"><i class="fa-solid fa-passport"></i></div>
-          <div class="card-tag-content">
-            <h4>Police Clearance Certificate (PCC)</h4>
-            <p>Certified Consular Clearance for Immigration, Visas and PR</p>
+    <div class="spec-hub-grid reveal-on-scroll">
+      <!-- Left Sticky Executive Inspection Console -->
+      <div class="spec-console-panel" id="specConsolePanel">
+        <div class="spec-console-top">
+          <span class="spec-console-pill">
+            <span class="spec-pulse-dot"></span>
+            Archival Ink-and-Roll
+          </span>
+          <span class="spec-console-counter" id="specIndexTag">01 / 08</span>
+        </div>
+
+        <!-- Circular Biometric Optical Lens -->
+        <div class="spec-lens-stage">
+          <div class="spec-optical-ring">
+            <div class="spec-optical-grid"></div>
+            <img src="images/real_thumbprint.jpg" alt="Authentic Forensic Rolled Thumb Impression" class="spec-thumb-img" />
+            <div class="spec-laser-sweep" id="specLaserSweep"></div>
+          </div>
+
+          <div class="spec-telemetry-row">
+            <span class="spec-tele-chip"><i class="fa-solid fa-crosshairs"></i> 500 DPI Archival</span>
+            <span class="spec-tele-chip"><i class="fa-solid fa-shield-check"></i> Zero Smudge</span>
+            <span class="spec-tele-chip"><i class="fa-solid fa-globe"></i> 25+ Nations</span>
           </div>
         </div>
 
-        <div class="scanner-service-card">
-          <div class="card-tag-icon"><i class="fa-solid fa-fingerprint"></i></div>
-          <div class="card-tag-content">
-            <h4>FBI FD-258 Cards (USA)</h4>
-            <p>Authentic FBI CJIS standard Fingerprinting and end-to-end seamless PCC process</p>
+        <!-- Dynamic Synchronized Spotlight Box -->
+        <div class="spec-spotlight-box" id="specSpotlightBox">
+          <div class="spec-spot-tag" id="specActiveTag">
+            <i class="fa-solid fa-award"></i>
+            <span>Consular &amp; Immigration Standard</span>
           </div>
+          <h3 id="specActiveTitle">Police Clearance Certificate (PCC)</h3>
+          <p id="specActiveDesc">Certified Consular Clearance for Immigration, Visas and PR</p>
+          <button type="button" class="spec-spot-cta" id="specBookBtn" onclick="bookActiveSpecialization()">
+            <span>Book Appointment</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
         </div>
 
-        <div class="scanner-service-card">
-          <div class="card-tag-icon"><i class="fa-solid fa-user-doctor"></i></div>
-          <div class="card-tag-content">
-            <h4>Medical, Physicians and Nursing Licenses</h4>
-            <p>NCLEX, CGFNS and State Medical Board Clearances as per State standards and IdentoGo requirements</p>
+        <!-- Smooth Auto-Cycle Controls & Progress -->
+        <div class="spec-console-footer">
+          <button type="button" class="spec-ctrl-btn" onclick="prevSpecItem()" title="Previous Specialization" aria-label="Previous Specialization">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button type="button" class="spec-ctrl-btn" id="specPlayPauseBtn" onclick="toggleSpecAutoPlay()" title="Pause / Resume Cycle" aria-label="Pause or Resume Cycle">
+            <i class="fa-solid fa-pause"></i>
+          </button>
+          <div class="spec-progress-track">
+            <div class="spec-progress-fill" id="specProgressFill"></div>
           </div>
-        </div>
-
-        <div class="scanner-service-card">
-          <div class="card-tag-icon"><i class="fa-solid fa-plane-departure"></i></div>
-          <div class="card-tag-content">
-            <h4>Visa &amp; Sovereign Embassy Filings</h4>
-            <p>Certified zero-smudge rolled impressions for 25+ nations</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Center Biometric Live Scanning Video Stage -->
-      <div class="scanner-center-stage">
-        <div class="scanner-viewport">
-          <!-- Background Grid & Sonar Reticle -->
-          <div class="scanner-grid-overlay"></div>
-          <div class="scanner-sonar-circle"></div>
-
-          <!-- Biometric Crosshair Corners (HUD) -->
-          <div class="hud-corner corner-top-left"></div>
-          <div class="hud-corner corner-top-right"></div>
-          <div class="hud-corner corner-bottom-left"></div>
-          <div class="hud-corner corner-bottom-right"></div>
-
-          <!-- Top Status Bar -->
-          <div class="scanner-hud-bar">
-            <div>
-              <span class="hud-rec-dot"></span>
-              <span class="hud-rec-text">LIVE FORENSIC SCAN</span>
-            </div>
-            <span class="hud-cjis-badge">FBI CJIS VERIFIED</span>
-          </div>
-
-          <!-- Sub-header Live Telemetry Readout -->
-          <div class="scanner-telemetry-bar">
-            <span>RES: 500 DPI</span>
-            <span id="scannerCoordinates">X: 248.6 &bull; Y: 512.3</span>
-            <span>NFIQ-2: 98/100</span>
-          </div>
-
-          <!-- Real Authentic Rolled Thumb Impression (Pristine, 100% Clean Without Any Text On Fingerprint) -->
-          <div class="fingerprint-wrapper">
-            <img src="images/real_thumbprint.jpg" alt="Authentic Forensic Rolled Thumb Impression" class="real-thumb-img" />
-          </div>
-
-          <!-- Moving Laser Scanning Beam & Atmospheric Glow -->
-          <div class="scanner-laser-bar">
-            <div class="laser-light-beam"></div>
-            <div class="laser-trail-glow"></div>
-          </div>
-
-          <!-- Bottom HUD Metrics Overlay -->
-          <div class="scanner-hud-bottom">
-            <div class="hud-metric">
-              <span class="metric-label">RIDGE DENSITY</span>
-              <span class="metric-val" style="color: #00f0ff;">100% SMUDGE-FREE</span>
-            </div>
-            <div class="hud-metric" style="text-align: right;">
-              <span class="metric-label">ACCEPTANCE</span>
-              <span class="metric-val" style="color: #10b981;">ZERO REJECTION</span>
-            </div>
-          </div>
-
-          <!-- Video Style Play / Scan Controls -->
-          <div class="scanner-video-controls">
-            <button class="scanner-control-btn" id="scannerPauseBtn" onclick="toggleScannerPlay()" title="Pause / Resume Live Scan">
-              <i class="fa-solid fa-pause"></i>
-            </button>
-            <div class="scanner-timeline">
-              <div class="scanner-timeline-bar"></div>
-            </div>
-            <span class="scanner-duration">00:06 / 00:06</span>
-          </div>
+          <button type="button" class="spec-ctrl-btn" onclick="nextSpecItem()" title="Next Specialization" aria-label="Next Specialization">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
         </div>
       </div>
 
-      <!-- Right Service Badges Column (High Contrast) -->
-      <div class="scanner-tags-col right-tags reveal-right">
-        <div class="scanner-service-card">
-          <div class="card-tag-icon"><i class="fa-solid fa-shield-halved"></i></div>
-          <div class="card-tag-content">
-            <h4>Criminal Background Checks</h4>
-            <p>Global Employer and Sovereign Security Clearance Vetting</p>
+      <!-- Right 2x4 Interactive Specialization Matrix -->
+      <div class="spec-cards-grid" id="specCardsGrid">
+        <!-- 01 -->
+        <div class="spec-card is-active" data-spec-idx="0" onclick="selectSpecItem(0)" onmouseenter="previewSpecItem(0)">
+          <div>
+            <div class="spec-card-head">
+              <div class="spec-card-icon"><i class="fa-solid fa-passport"></i></div>
+              <span class="spec-card-num">01</span>
+            </div>
+            <div class="spec-card-body">
+              <h4>Police Clearance Certificate (PCC)</h4>
+              <p>Certified Consular Clearance for Immigration, Visas and PR</p>
+            </div>
+          </div>
+          <div class="spec-card-foot">
+            <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> Consular Accepted</span>
+            <i class="fa-solid fa-arrow-right spec-arrow"></i>
           </div>
         </div>
 
-        <div class="scanner-service-card">
-          <div class="card-tag-icon"><i class="fa-solid fa-briefcase"></i></div>
-          <div class="card-tag-content">
-            <h4>FINRA US Corporate Licensing</h4>
-            <p>Mandatory Financial Broker Dealer and Fintech Compliance according to the U.S. Securities and Exchange Commission (SEC) under Rule 17f-2 of the Securities Exchange Act of 1934.</p>
+        <!-- 02 -->
+        <div class="spec-card" data-spec-idx="1" onclick="selectSpecItem(1)" onmouseenter="previewSpecItem(1)">
+          <div>
+            <div class="spec-card-head">
+              <div class="spec-card-icon"><i class="fa-solid fa-fingerprint"></i></div>
+              <span class="spec-card-num">02</span>
+            </div>
+            <div class="spec-card-body">
+              <h4>FBI FD-258 Cards (USA)</h4>
+              <p>Authentic FBI CJIS standard Fingerprinting and end-to-end seamless PCC process</p>
+            </div>
+          </div>
+          <div class="spec-card-foot">
+            <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> Official Cards in Stock</span>
+            <i class="fa-solid fa-arrow-right spec-arrow"></i>
           </div>
         </div>
 
-        <div class="scanner-service-card">
-          <div class="card-tag-icon"><i class="fa-solid fa-dice"></i></div>
-          <div class="card-tag-content">
-            <h4>Gaming License Fingerprinting</h4>
-            <p>We provide officially approved Fingerprinting that complies with the regulatory standards and specifications prescribed by the International Gaming Board.</p>
+        <!-- 03 -->
+        <div class="spec-card" data-spec-idx="2" onclick="selectSpecItem(2)" onmouseenter="previewSpecItem(2)">
+          <div>
+            <div class="spec-card-head">
+              <div class="spec-card-icon"><i class="fa-solid fa-user-doctor"></i></div>
+              <span class="spec-card-num">03</span>
+            </div>
+            <div class="spec-card-body">
+              <h4>Medical, Physicians and Nursing Licenses</h4>
+              <p>NCLEX, CGFNS and State Medical Board Clearances as per State standards and IdentoGo requirements</p>
+            </div>
+          </div>
+          <div class="spec-card-foot">
+            <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> IdentoGo &amp; State Standards</span>
+            <i class="fa-solid fa-arrow-right spec-arrow"></i>
           </div>
         </div>
 
-        <div class="scanner-service-card">
-          <div class="card-tag-icon"><i class="fa-solid fa-building-columns"></i></div>
-          <div class="card-tag-content">
-            <h4>Immigration, Visas and PR</h4>
-            <p>Certified Clearances for USA, UK, Canada, Australia, Singapore, Qatar, UAE and 25+ countries</p>
+        <!-- 04 -->
+        <div class="spec-card" data-spec-idx="3" onclick="selectSpecItem(3)" onmouseenter="previewSpecItem(3)">
+          <div>
+            <div class="spec-card-head">
+              <div class="spec-card-icon"><i class="fa-solid fa-plane-departure"></i></div>
+              <span class="spec-card-num">04</span>
+            </div>
+            <div class="spec-card-body">
+              <h4>Visa &amp; Sovereign Embassy Filings</h4>
+              <p>Certified zero-smudge rolled impressions for 25+ nations</p>
+            </div>
+          </div>
+          <div class="spec-card-foot">
+            <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> 25+ Sovereign Nations</span>
+            <i class="fa-solid fa-arrow-right spec-arrow"></i>
+          </div>
+        </div>
+
+        <!-- 05 -->
+        <div class="spec-card" data-spec-idx="4" onclick="selectSpecItem(4)" onmouseenter="previewSpecItem(4)">
+          <div>
+            <div class="spec-card-head">
+              <div class="spec-card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <span class="spec-card-num">05</span>
+            </div>
+            <div class="spec-card-body">
+              <h4>Criminal Background Checks</h4>
+              <p>Global Employer and Sovereign Security Clearance Vetting</p>
+            </div>
+          </div>
+          <div class="spec-card-foot">
+            <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> Employer Vetting</span>
+            <i class="fa-solid fa-arrow-right spec-arrow"></i>
+          </div>
+        </div>
+
+        <!-- 06 -->
+        <div class="spec-card" data-spec-idx="5" onclick="selectSpecItem(5)" onmouseenter="previewSpecItem(5)">
+          <div>
+            <div class="spec-card-head">
+              <div class="spec-card-icon"><i class="fa-solid fa-briefcase"></i></div>
+              <span class="spec-card-num">06</span>
+            </div>
+            <div class="spec-card-body">
+              <h4>FINRA US Corporate Licensing</h4>
+              <p>Mandatory Financial Broker Dealer and Fintech Compliance according to the U.S. Securities and Exchange Commission (SEC) under Rule 17f-2 of the Securities Exchange Act of 1934.</p>
+            </div>
+          </div>
+          <div class="spec-card-foot">
+            <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> SEC Rule 17f-2 Compliant</span>
+            <i class="fa-solid fa-arrow-right spec-arrow"></i>
+          </div>
+        </div>
+
+        <!-- 07 -->
+        <div class="spec-card" data-spec-idx="6" onclick="selectSpecItem(6)" onmouseenter="previewSpecItem(6)">
+          <div>
+            <div class="spec-card-head">
+              <div class="spec-card-icon"><i class="fa-solid fa-dice"></i></div>
+              <span class="spec-card-num">07</span>
+            </div>
+            <div class="spec-card-body">
+              <h4>Gaming License Fingerprinting</h4>
+              <p>We provide officially approved Fingerprinting that complies with the regulatory standards and specifications prescribed by the International Gaming Board.</p>
+            </div>
+          </div>
+          <div class="spec-card-foot">
+            <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> Gaming Board Approved</span>
+            <i class="fa-solid fa-arrow-right spec-arrow"></i>
+          </div>
+        </div>
+
+        <!-- 08 -->
+        <div class="spec-card" data-spec-idx="7" onclick="selectSpecItem(7)" onmouseenter="previewSpecItem(7)">
+          <div>
+            <div class="spec-card-head">
+              <div class="spec-card-icon"><i class="fa-solid fa-building-columns"></i></div>
+              <span class="spec-card-num">08</span>
+            </div>
+            <div class="spec-card-body">
+              <h4>Immigration, Visas and PR</h4>
+              <p>Certified Clearances for USA, UK, Canada, Australia, Singapore, Qatar, UAE and 25+ countries</p>
+            </div>
+          </div>
+          <div class="spec-card-foot">
+            <span><i class="fa-solid fa-circle-check" style="color: #16a34a;"></i> Zero Rejection Guarantee</span>
+            <i class="fa-solid fa-arrow-right spec-arrow"></i>
           </div>
         </div>
       </div>
@@ -5313,8 +5420,21 @@
     // ============================================
     // MODAL POPUP CONTROLLERS (GLOBAL FUNCTIONS)
     // ============================================
-    window.openEnquiryModal = function() {
+    window.openEnquiryModal = function(serviceHint) {
       const modal = document.getElementById('enquiryModal');
+      const selectEl = document.getElementById('modalService');
+      if (selectEl && serviceHint) {
+        const lower = serviceHint.toLowerCase();
+        if (lower.includes('doorstep')) {
+          selectEl.value = 'doorstep';
+        } else if (lower.includes('finra')) {
+          selectEl.value = 'finra';
+        } else if (lower.includes('medical') || lower.includes('gaming') || lower.includes('criminal') || lower.includes('fbi')) {
+          selectEl.value = 'licensing';
+        } else {
+          selectEl.value = 'pcc';
+        }
+      }
       if (modal) {
         modal.classList.add('active');
         document.body.style.overflow = 'hidden';
@@ -5951,20 +6071,159 @@
     });
 
 
-    // Live Biometric Scanner Control
-    window.toggleScannerPlay = function() {
-      const laserBar = document.querySelector('.scanner-laser-bar');
-      const timelineBar = document.querySelector('.scanner-timeline-bar');
-      const btnIcon = document.querySelector('#scannerPauseBtn i');
-      if (laserBar && timelineBar) {
-        const isPaused = laserBar.style.animationPlayState === 'paused';
-        laserBar.style.animationPlayState = isPaused ? 'running' : 'paused';
-        timelineBar.style.animationPlayState = isPaused ? 'running' : 'paused';
-        if (btnIcon) {
-          btnIcon.className = isPaused ? 'fa-solid fa-pause' : 'fa-solid fa-play';
-        }
+    // ============================================
+    // INTERACTIVE FORENSIC SPECIALIZATION HUB CONTROLLER
+    // ============================================
+    const specItems = [
+      {
+        tag: "Consular & Immigration Standard",
+        title: "Police Clearance Certificate (PCC)",
+        desc: "Certified Consular Clearance for Immigration, Visas and PR"
+      },
+      {
+        tag: "FBI CJIS Certified Format",
+        title: "FBI FD-258 Cards (USA)",
+        desc: "Authentic FBI CJIS standard Fingerprinting and end-to-end seamless PCC process"
+      },
+      {
+        tag: "Healthcare & IdentoGO Standards",
+        title: "Medical, Physicians and Nursing Licenses",
+        desc: "NCLEX, CGFNS and State Medical Board Clearances as per State standards and IdentoGo requirements"
+      },
+      {
+        tag: "Sovereign Embassy Compliance",
+        title: "Visa & Sovereign Embassy Filings",
+        desc: "Certified zero-smudge rolled impressions for 25+ nations"
+      },
+      {
+        tag: "Global Employer Screening",
+        title: "Criminal Background Checks",
+        desc: "Global Employer and Sovereign Security Clearance Vetting"
+      },
+      {
+        tag: "U.S. SEC Rule 17f-2 Compliance",
+        title: "FINRA US Corporate Licensing",
+        desc: "Mandatory Financial Broker Dealer and Fintech Compliance according to the U.S. Securities and Exchange Commission (SEC) under Rule 17f-2 of the Securities Exchange Act of 1934."
+      },
+      {
+        tag: "International Gaming Regulatory",
+        title: "Gaming License Fingerprinting",
+        desc: "We provide officially approved Fingerprinting that complies with the regulatory standards and specifications prescribed by the International Gaming Board."
+      },
+      {
+        tag: "Global PR & Residency Filings",
+        title: "Immigration, Visas and PR",
+        desc: "Certified Clearances for USA, UK, Canada, Australia, Singapore, Qatar, UAE and 25+ countries"
+      }
+    ];
+
+    let activeSpecIdx = 0;
+    let specAutoPlaying = true;
+    let specAutoTimer = null;
+    let specSwitchTimeout = null;
+
+    function renderSpecSpotlight(idx) {
+      const item = specItems[idx];
+      if (!item) return;
+
+      activeSpecIdx = idx;
+      const cards = document.querySelectorAll('.spec-card');
+      cards.forEach((c, i) => {
+        c.classList.toggle('is-active', i === idx);
+      });
+
+      const indexTag = document.getElementById('specIndexTag');
+      const progressFill = document.getElementById('specProgressFill');
+      const spotlightBox = document.getElementById('specSpotlightBox');
+      const tagEl = document.getElementById('specActiveTag');
+      const titleEl = document.getElementById('specActiveTitle');
+      const descEl = document.getElementById('specActiveDesc');
+
+      if (indexTag) {
+        indexTag.textContent = String(idx + 1).padStart(2, '0') + ' / 08';
+      }
+      if (progressFill) {
+        progressFill.style.width = (((idx + 1) / specItems.length) * 100) + '%';
+      }
+
+      if (spotlightBox && titleEl && descEl && tagEl) {
+        spotlightBox.classList.add('is-switching');
+        if (specSwitchTimeout) clearTimeout(specSwitchTimeout);
+        specSwitchTimeout = setTimeout(() => {
+          tagEl.innerHTML = '<i class="fa-solid fa-award"></i><span>' + item.tag + '</span>';
+          titleEl.textContent = item.title;
+          descEl.textContent = item.desc;
+          spotlightBox.classList.remove('is-switching');
+        }, 120);
+      }
+    }
+
+    function startSpecAutoCycle() {
+      if (specAutoTimer) clearInterval(specAutoTimer);
+      if (!specAutoPlaying) return;
+      specAutoTimer = setInterval(() => {
+        const nextIdx = (activeSpecIdx + 1) % specItems.length;
+        renderSpecSpotlight(nextIdx);
+      }, 4200);
+    }
+
+    window.selectSpecItem = function(idx) {
+      renderSpecSpotlight(idx);
+      startSpecAutoCycle();
+    };
+
+    window.previewSpecItem = function(idx) {
+      if (idx !== activeSpecIdx) {
+        renderSpecSpotlight(idx);
       }
     };
+
+    window.nextSpecItem = function() {
+      const nextIdx = (activeSpecIdx + 1) % specItems.length;
+      renderSpecSpotlight(nextIdx);
+      startSpecAutoCycle();
+    };
+
+    window.prevSpecItem = function() {
+      const prevIdx = (activeSpecIdx - 1 + specItems.length) % specItems.length;
+      renderSpecSpotlight(prevIdx);
+      startSpecAutoCycle();
+    };
+
+    window.toggleSpecAutoPlay = function() {
+      specAutoPlaying = !specAutoPlaying;
+      const btnIcon = document.querySelector('#specPlayPauseBtn i');
+      const laser = document.getElementById('specLaserSweep');
+      if (btnIcon) {
+        btnIcon.className = specAutoPlaying ? 'fa-solid fa-pause' : 'fa-solid fa-play';
+      }
+      if (laser) {
+        laser.style.animationPlayState = specAutoPlaying ? 'running' : 'paused';
+      }
+      if (specAutoPlaying) {
+        startSpecAutoCycle();
+      } else if (specAutoTimer) {
+        clearInterval(specAutoTimer);
+      }
+    };
+
+    window.bookActiveSpecialization = function() {
+      const current = specItems[activeSpecIdx];
+      window.openEnquiryModal(current ? current.title : 'Police Clearance Certificate (PCC)');
+    };
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const hubGrid = document.querySelector('.spec-hub-grid');
+      if (hubGrid) {
+        startSpecAutoCycle();
+        hubGrid.addEventListener('mouseenter', () => {
+          if (specAutoTimer) clearInterval(specAutoTimer);
+        });
+        hubGrid.addEventListener('mouseleave', () => {
+          if (specAutoPlaying) startSpecAutoCycle();
+        });
+      }
+    });
 
   </script>
 
@@ -6021,6 +6280,8 @@
           <select required id="modalService">
             <option value="pcc">Police Clearance Certificate (PCC)</option>
             <option value="finra">FINRA Corporate Fingerprinting</option>
+            <option value="licensing">FBI FD-258 / Medical / Gaming Licensing</option>
+            <option value="doorstep">Doorstep Fingerprinting Service (Hyderabad)</option>
           </select>
         </div>
         <div class="form-field">
