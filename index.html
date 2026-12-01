@@ -3204,12 +3204,12 @@
 
 
     /* ==========================================================================
-       BESPOKE INTERACTIVE SPLIT FORENSIC SPECIALIZATION HUB (ORIGINAL LAYOUT)
+       EXECUTIVE EDITORIAL INK-AND-ROLL SPECIALIZATION SHOWCASE (NO SCANNER)
        ========================================================================== */
     .spec-hub-section {
       background:
-        radial-gradient(ellipse 60% 50% at 15% 15%, rgba(107, 157, 210, 0.1) 0%, transparent 65%),
-        radial-gradient(ellipse 50% 45% at 88% 85%, rgba(26, 49, 80, 0.06) 0%, transparent 60%),
+        radial-gradient(ellipse 65% 45% at 10% 10%, rgba(107, 157, 210, 0.09) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 45% at 90% 90%, rgba(26, 49, 80, 0.05) 0%, transparent 60%),
         linear-gradient(180deg, #f8fafc 0%, #ffffff 55%, #f8fafc 100%);
       padding: 100px 5%;
       position: relative;
@@ -3218,270 +3218,230 @@
       border-bottom: 1px solid #e2e8f0;
     }
 
+    /* Interactive Category Filter Tabs */
+    .spec-filter-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: -24px auto 42px;
+      max-width: 780px;
+      background: #ffffff;
+      padding: 8px 12px;
+      border-radius: 50px;
+      border: 1px solid #dbe6f1;
+      box-shadow: 0 8px 24px rgba(26, 49, 80, 0.06);
+    }
+    .spec-filter-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      padding: 9px 20px;
+      border-radius: 40px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #475569;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .spec-filter-btn:hover {
+      background: #f1f5f9;
+      color: #1a3150;
+    }
+    .spec-filter-btn.is-selected {
+      background: #1a3150;
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(26, 49, 80, 0.22);
+    }
+
     .spec-hub-grid {
       max-width: 1320px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 420px 1fr;
+      grid-template-columns: 440px 1fr;
       gap: 34px;
       align-items: start;
       position: relative;
     }
 
-    /* Left Sticky Executive Inspection Console */
-    .spec-console-panel {
-      background: linear-gradient(155deg, #0b182b 0%, #132846 62%, #19365d 100%);
-      border-radius: 24px;
-      padding: 28px;
-      color: #ffffff;
+    /* Left Sticky Editorial Specimen & Service Preview Card (Clean White Executive Theme) */
+    .ink-spotlight-panel {
+      background: #ffffff;
+      border-radius: 22px;
+      border: 1.5px solid #dbe6f1;
+      box-shadow: 0 22px 52px rgba(26, 49, 80, 0.10);
       position: sticky;
       top: 96px;
-      border: 1px solid rgba(107, 157, 210, 0.28);
-      box-shadow: 0 24px 55px rgba(10, 22, 42, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.1);
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      gap: 20px;
     }
-    .spec-console-panel::before {
-      content: '';
-      position: absolute;
-      top: -90px;
-      right: -90px;
-      width: 240px;
-      height: 240px;
-      background: radial-gradient(circle, rgba(107, 157, 210, 0.24) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .spec-console-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
+    .ink-media-frame {
       position: relative;
-      z-index: 2;
-    }
-    .spec-console-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 13px;
-      border-radius: 30px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(107, 157, 210, 0.35);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      color: #dbeafe;
-    }
-    .spec-pulse-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #38bdf8;
-      box-shadow: 0 0 10px rgba(56, 189, 248, 0.9);
-      animation: specDotPulse 2s ease-in-out infinite;
-    }
-    @keyframes specDotPulse {
-      0%, 100% { transform: scale(0.9); opacity: 0.7; }
-      50% { transform: scale(1.25); opacity: 1; }
-    }
-    .spec-console-counter {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 1px;
-      color: #93c5fd;
-      background: rgba(15, 23, 42, 0.45);
-      padding: 5px 12px;
-      border-radius: 20px;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    /* Circular Biometric Optical Lens Stage */
-    .spec-lens-stage {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      padding: 14px 0 6px;
-      z-index: 2;
-    }
-    .spec-optical-ring {
-      position: relative;
-      width: 196px;
-      height: 196px;
-      border-radius: 50%;
-      background: radial-gradient(circle at center, rgba(16, 37, 68, 0.95) 0%, rgba(8, 19, 34, 0.98) 100%);
-      border: 2px solid rgba(107, 157, 210, 0.42);
-      box-shadow: 0 0 40px rgba(56, 189, 248, 0.16), inset 0 0 28px rgba(107, 157, 210, 0.15);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      width: 100%;
+      aspect-ratio: 16 / 10;
       overflow: hidden;
+      background: #f1f5f9;
+      border-bottom: 1px solid #e2e8f0;
     }
-    .spec-optical-ring::before {
-      content: '';
-      position: absolute;
-      inset: 8px;
-      border-radius: 50%;
-      border: 1px dashed rgba(147, 197, 253, 0.35);
-      animation: specReticleSpin 28s linear infinite;
-      pointer-events: none;
+    .ink-media-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: opacity 0.28s ease, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    @keyframes specReticleSpin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+    .ink-spotlight-panel:hover .ink-media-frame img {
+      transform: scale(1.04);
     }
-    .spec-optical-grid {
+    .ink-media-frame img.is-fading {
+      opacity: 0.35;
+    }
+    .ink-media-gradient {
       position: absolute;
       inset: 0;
-      background-image:
-        linear-gradient(rgba(107, 157, 210, 0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(107, 157, 210, 0.08) 1px, transparent 1px);
-      background-size: 18px 18px;
-      border-radius: 50%;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.08) 0%, rgba(15, 23, 42, 0) 45%, rgba(15, 23, 42, 0.65) 100%);
       pointer-events: none;
     }
-    .spec-thumb-img {
-      width: 124px;
-      height: 148px;
-      object-fit: contain;
-      mix-blend-mode: screen;
-      filter: brightness(1.08) contrast(1.18) drop-shadow(0 0 14px rgba(56, 189, 248, 0.4));
-      mask-image: radial-gradient(ellipse 68% 76% at 50% 50%, black 50%, transparent 100%);
-      -webkit-mask-image: radial-gradient(ellipse 68% 76% at 50% 50%, black 50%, transparent 100%);
-      animation: specThumbBreath 4s ease-in-out infinite alternate;
-      position: relative;
+    .ink-media-counter {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
       z-index: 2;
     }
-    @keyframes specThumbBreath {
-      0% { transform: scale(0.98); opacity: 0.9; }
-      100% { transform: scale(1.03); opacity: 1; }
-    }
-    .spec-laser-sweep {
+    .ink-media-chip {
       position: absolute;
-      left: 10%;
-      width: 80%;
-      height: 2.5px;
-      background: linear-gradient(90deg, transparent 0%, #60a5fa 25%, #e0f2fe 50%, #60a5fa 75%, transparent 100%);
-      box-shadow: 0 0 12px rgba(56, 189, 248, 0.8), 0 -10px 18px rgba(56, 189, 248, 0.25);
-      z-index: 4;
-      animation: specLaserSweep 3.2s ease-in-out infinite alternate;
-      pointer-events: none;
+      bottom: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      color: #1a3150;
+      padding: 6px 14px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+      z-index: 2;
     }
-    @keyframes specLaserSweep {
-      0% { top: 24px; }
-      100% { top: 168px; }
+    .ink-media-chip i {
+      color: #c9933b;
     }
 
-    .spec-telemetry-row {
+    /* Editorial Details Panel */
+    .ink-spotlight-body {
+      padding: 26px 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: opacity 0.24s ease, transform 0.24s ease;
+    }
+    .ink-spotlight-body.is-switching {
+      opacity: 0.35;
+      transform: translateY(4px);
+    }
+    .ink-spot-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: #3a7bc8;
+    }
+    .ink-spotlight-body h3 {
+      font-size: 21px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.3;
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .ink-spotlight-body p {
+      font-size: 14px;
+      color: #475569;
+      line-height: 1.65;
+      margin: 0;
+      min-height: 68px;
+    }
+
+    .ink-assurance-strip {
       display: flex;
       align-items: center;
-      justify-content: center;
-      gap: 8px;
       flex-wrap: wrap;
-      margin-top: 14px;
+      gap: 8px;
+      margin: 4px 0 6px;
     }
-    .spec-tele-chip {
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      color: #cbd5e1;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      padding: 4px 10px;
+    .ink-assurance-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #1a3150;
+      background: #f0f6fc;
+      border: 1px solid #dbeafe;
+      padding: 5px 11px;
       border-radius: 20px;
       display: inline-flex;
       align-items: center;
       gap: 5px;
     }
-    .spec-tele-chip i {
-      color: #60a5fa;
-      font-size: 10px;
+    .ink-assurance-pill i {
+      color: #16a34a;
+      font-size: 11px;
     }
 
-    /* Dynamic Spotlight Box inside Left Console */
-    .spec-spotlight-box {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(12px);
-      border-radius: 18px;
-      padding: 22px;
-      position: relative;
-      z-index: 2;
-      transition: opacity 0.24s ease, transform 0.24s ease;
-    }
-    .spec-spotlight-box.is-switching {
-      opacity: 0.35;
-      transform: translateY(4px);
-    }
-    .spec-spot-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.7px;
-      color: #f7d070;
-      margin-bottom: 8px;
-    }
-    .spec-spotlight-box h3 {
-      font-size: 20px;
-      font-weight: 800;
-      color: #ffffff;
-      line-height: 1.3;
-      margin-bottom: 10px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
-    .spec-spotlight-box p {
-      font-size: 13.5px;
-      color: #cbd5e1;
-      line-height: 1.65;
-      margin-bottom: 18px;
-      min-height: 66px;
-    }
-    .spec-spot-cta {
+    .ink-spot-cta {
       width: 100%;
-      padding: 12px 18px;
-      border-radius: 11px;
-      background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
-      color: #1a3150;
-      font-size: 14px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: #1a3150;
+      color: #ffffff;
+      font-size: 14.5px;
       font-weight: 700;
       border: none;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      gap: 9px;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 6px 18px rgba(26, 49, 80, 0.22);
     }
-    .spec-spot-cta:hover {
-      background: linear-gradient(135deg, #65a3dc 0%, #3a7bc8 100%);
-      color: #ffffff;
+    .ink-spot-cta:hover {
+      background: linear-gradient(135deg, #3a7bc8 0%, #65a3dc 100%);
       transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(58, 123, 200, 0.4);
+      box-shadow: 0 10px 24px rgba(58, 123, 200, 0.34);
     }
 
-    /* Console Controls Bar */
-    .spec-console-footer {
+    /* Clean Footer Navigation Controls */
+    .ink-console-footer {
       display: flex;
       align-items: center;
       gap: 12px;
-      position: relative;
-      z-index: 2;
-      padding-top: 2px;
+      padding: 14px 28px 20px;
+      border-top: 1px solid #f1f5f9;
+      background: #fafcff;
     }
     .spec-ctrl-btn {
-      width: 32px;
-      height: 32px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      color: #dbeafe;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      color: #1a3150;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -3489,24 +3449,25 @@
       cursor: pointer;
       transition: all 0.22s ease;
       flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
     .spec-ctrl-btn:hover {
-      background: #3a7bc8;
-      border-color: #65a3dc;
+      background: #1a3150;
+      border-color: #1a3150;
       color: #ffffff;
-      transform: scale(1.08);
+      transform: scale(1.06);
     }
     .spec-progress-track {
       flex: 1;
-      height: 4px;
+      height: 5px;
       border-radius: 10px;
-      background: rgba(255, 255, 255, 0.14);
+      background: #e2e8f0;
       overflow: hidden;
     }
     .spec-progress-fill {
       width: 12.5%;
       height: 100%;
-      background: linear-gradient(90deg, #60a5fa 0%, #38bdf8 100%);
+      background: linear-gradient(90deg, #1a3150 0%, #6B9DD2 100%);
       border-radius: 10px;
       transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1);
     }
@@ -3531,6 +3492,9 @@
       gap: 14px;
       transition: all 0.34s cubic-bezier(0.16, 1, 0.3, 1);
       box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .spec-card.is-hidden-filter {
+      display: none !important;
     }
     .spec-card::before {
       content: '';
@@ -3652,7 +3616,7 @@
 
     @media (max-width: 1120px) {
       .spec-hub-grid {
-        grid-template-columns: 360px 1fr;
+        grid-template-columns: 370px 1fr;
         gap: 24px;
       }
       .spec-cards-grid {
@@ -3664,14 +3628,19 @@
       .spec-hub-section {
         padding: 70px 5%;
       }
+      .spec-filter-bar {
+        border-radius: 18px;
+        margin-top: -10px;
+        margin-bottom: 28px;
+      }
       .spec-hub-grid {
         grid-template-columns: 1fr;
         gap: 28px;
       }
-      .spec-console-panel {
+      .ink-spotlight-panel {
         position: relative;
         top: 0;
-        max-width: 560px;
+        max-width: 580px;
         margin: 0 auto;
         width: 100%;
       }
@@ -3681,11 +3650,18 @@
       .spec-cards-grid {
         grid-template-columns: 1fr;
       }
-      .spec-console-panel {
-        padding: 22px 18px;
+      .ink-spotlight-body {
+        padding: 20px 18px;
       }
-      .spec-spotlight-box p {
+      .ink-spotlight-body p {
         min-height: auto;
+      }
+      .ink-console-footer {
+        padding: 12px 18px 18px;
+      }
+      .spec-filter-btn {
+        font-size: 12.5px;
+        padding: 7px 14px;
       }
     }
 
@@ -4345,66 +4321,75 @@
     </div>
   </section>
 
-  <!-- Bespoke Interactive Split Forensic Specialization Hub -->
+  <!-- Executive Editorial Ink-and-Roll Specialization Showcase (No Scanner) -->
   <section class="spec-hub-section" id="biometric-scanner">
     <div class="section-head reveal-on-scroll">
-      <span class="tag-badge">Certified Biometrics</span>
+      <span class="tag-badge">Certified Ink &amp; Roll Expertise</span>
       <h2 class="section-title">We Are Specialized in Ink and Roll Fingerprinting and PCC Services For</h2>
       <p class="section-desc">Court admissible Ink rolled Impressions in accordance with the requirements of International Consulates and Federal Agencies.</p>
     </div>
 
+    <!-- Interactive Category Filter Bar -->
+    <div class="spec-filter-bar reveal-on-scroll" role="tablist" aria-label="Filter fingerprinting specializations">
+      <button type="button" class="spec-filter-btn is-selected" data-filter="all" onclick="filterSpecCategory('all', this)">
+        <i class="fa-solid fa-layer-group"></i>
+        <span>All Services (08)</span>
+      </button>
+      <button type="button" class="spec-filter-btn" data-filter="pcc" onclick="filterSpecCategory('pcc', this)">
+        <i class="fa-solid fa-passport"></i>
+        <span>PCC &amp; Immigration</span>
+      </button>
+      <button type="button" class="spec-filter-btn" data-filter="corporate" onclick="filterSpecCategory('corporate', this)">
+        <i class="fa-solid fa-briefcase"></i>
+        <span>FINRA &amp; Gaming</span>
+      </button>
+      <button type="button" class="spec-filter-btn" data-filter="licensing" onclick="filterSpecCategory('licensing', this)">
+        <i class="fa-solid fa-user-doctor"></i>
+        <span>Medical &amp; Security</span>
+      </button>
+    </div>
+
     <div class="spec-hub-grid reveal-on-scroll">
-      <!-- Left Sticky Executive Inspection Console -->
-      <div class="spec-console-panel" id="specConsolePanel">
-        <div class="spec-console-top">
-          <span class="spec-console-pill">
-            <span class="spec-pulse-dot"></span>
-            Archival Ink-and-Roll
+      <!-- Left Sticky Editorial Photography & Dossier Card -->
+      <div class="ink-spotlight-panel" id="specConsolePanel">
+        <div class="ink-media-frame">
+          <img id="specSpotImg" src="images/pcc_hero.jpg" alt="Certified Ink-and-Roll Fingerprinting &amp; Consular Verification">
+          <div class="ink-media-gradient"></div>
+          <span class="ink-media-counter" id="specIndexTag">01 / 08</span>
+          <span class="ink-media-chip" id="specSpotChip">
+            <i class="fa-solid fa-stamp"></i>
+            <span>Archival Ink &amp; Roll</span>
           </span>
-          <span class="spec-console-counter" id="specIndexTag">01 / 08</span>
         </div>
 
-        <!-- Circular Biometric Optical Lens -->
-        <div class="spec-lens-stage">
-          <div class="spec-optical-ring">
-            <div class="spec-optical-grid"></div>
-            <img src="images/real_thumbprint.jpg" alt="Authentic Forensic Rolled Thumb Impression" class="spec-thumb-img" />
-            <div class="spec-laser-sweep" id="specLaserSweep"></div>
-          </div>
-
-          <div class="spec-telemetry-row">
-            <span class="spec-tele-chip"><i class="fa-solid fa-crosshairs"></i> 500 DPI Archival</span>
-            <span class="spec-tele-chip"><i class="fa-solid fa-shield-check"></i> Zero Smudge</span>
-            <span class="spec-tele-chip"><i class="fa-solid fa-globe"></i> 25+ Nations</span>
-          </div>
-        </div>
-
-        <!-- Dynamic Synchronized Spotlight Box -->
-        <div class="spec-spotlight-box" id="specSpotlightBox">
-          <div class="spec-spot-tag" id="specActiveTag">
+        <div class="ink-spotlight-body" id="specSpotlightBox">
+          <div class="ink-spot-eyebrow" id="specActiveTag">
             <i class="fa-solid fa-award"></i>
             <span>Consular &amp; Immigration Standard</span>
           </div>
           <h3 id="specActiveTitle">Police Clearance Certificate (PCC)</h3>
           <p id="specActiveDesc">Certified Consular Clearance for Immigration, Visas and PR</p>
-          <button type="button" class="spec-spot-cta" id="specBookBtn" onclick="bookActiveSpecialization()">
+
+          <div class="ink-assurance-strip">
+            <span class="ink-assurance-pill"><i class="fa-solid fa-circle-check"></i> Archival Ink</span>
+            <span class="ink-assurance-pill"><i class="fa-solid fa-circle-check"></i> Official Stock</span>
+            <span class="ink-assurance-pill"><i class="fa-solid fa-circle-check"></i> Zero Smudge</span>
+          </div>
+
+          <button type="button" class="ink-spot-cta" id="specBookBtn" onclick="bookActiveSpecialization()">
             <span>Book Appointment</span>
             <i class="fa-solid fa-arrow-right"></i>
           </button>
         </div>
 
-        <!-- Smooth Auto-Cycle Controls & Progress -->
-        <div class="spec-console-footer">
-          <button type="button" class="spec-ctrl-btn" onclick="prevSpecItem()" title="Previous Specialization" aria-label="Previous Specialization">
+        <div class="ink-console-footer">
+          <button type="button" class="spec-ctrl-btn" onclick="prevSpecItem()" title="Previous Service" aria-label="Previous Service">
             <i class="fa-solid fa-chevron-left"></i>
-          </button>
-          <button type="button" class="spec-ctrl-btn" id="specPlayPauseBtn" onclick="toggleSpecAutoPlay()" title="Pause / Resume Cycle" aria-label="Pause or Resume Cycle">
-            <i class="fa-solid fa-pause"></i>
           </button>
           <div class="spec-progress-track">
             <div class="spec-progress-fill" id="specProgressFill"></div>
           </div>
-          <button type="button" class="spec-ctrl-btn" onclick="nextSpecItem()" title="Next Specialization" aria-label="Next Specialization">
+          <button type="button" class="spec-ctrl-btn" onclick="nextSpecItem()" title="Next Service" aria-label="Next Service">
             <i class="fa-solid fa-chevron-right"></i>
           </button>
         </div>
@@ -4413,7 +4398,7 @@
       <!-- Right 2x4 Interactive Specialization Matrix -->
       <div class="spec-cards-grid" id="specCardsGrid">
         <!-- 01 -->
-        <div class="spec-card is-active" data-spec-idx="0" onclick="selectSpecItem(0)" onmouseenter="previewSpecItem(0)">
+        <div class="spec-card is-active" data-spec-idx="0" data-category="pcc" onclick="selectSpecItem(0)" onmouseenter="previewSpecItem(0)">
           <div>
             <div class="spec-card-head">
               <div class="spec-card-icon"><i class="fa-solid fa-passport"></i></div>
@@ -4431,7 +4416,7 @@
         </div>
 
         <!-- 02 -->
-        <div class="spec-card" data-spec-idx="1" onclick="selectSpecItem(1)" onmouseenter="previewSpecItem(1)">
+        <div class="spec-card" data-spec-idx="1" data-category="pcc" onclick="selectSpecItem(1)" onmouseenter="previewSpecItem(1)">
           <div>
             <div class="spec-card-head">
               <div class="spec-card-icon"><i class="fa-solid fa-fingerprint"></i></div>
@@ -4449,7 +4434,7 @@
         </div>
 
         <!-- 03 -->
-        <div class="spec-card" data-spec-idx="2" onclick="selectSpecItem(2)" onmouseenter="previewSpecItem(2)">
+        <div class="spec-card" data-spec-idx="2" data-category="licensing" onclick="selectSpecItem(2)" onmouseenter="previewSpecItem(2)">
           <div>
             <div class="spec-card-head">
               <div class="spec-card-icon"><i class="fa-solid fa-user-doctor"></i></div>
@@ -4467,7 +4452,7 @@
         </div>
 
         <!-- 04 -->
-        <div class="spec-card" data-spec-idx="3" onclick="selectSpecItem(3)" onmouseenter="previewSpecItem(3)">
+        <div class="spec-card" data-spec-idx="3" data-category="pcc" onclick="selectSpecItem(3)" onmouseenter="previewSpecItem(3)">
           <div>
             <div class="spec-card-head">
               <div class="spec-card-icon"><i class="fa-solid fa-plane-departure"></i></div>
@@ -4485,7 +4470,7 @@
         </div>
 
         <!-- 05 -->
-        <div class="spec-card" data-spec-idx="4" onclick="selectSpecItem(4)" onmouseenter="previewSpecItem(4)">
+        <div class="spec-card" data-spec-idx="4" data-category="licensing" onclick="selectSpecItem(4)" onmouseenter="previewSpecItem(4)">
           <div>
             <div class="spec-card-head">
               <div class="spec-card-icon"><i class="fa-solid fa-shield-halved"></i></div>
@@ -4503,7 +4488,7 @@
         </div>
 
         <!-- 06 -->
-        <div class="spec-card" data-spec-idx="5" onclick="selectSpecItem(5)" onmouseenter="previewSpecItem(5)">
+        <div class="spec-card" data-spec-idx="5" data-category="corporate" onclick="selectSpecItem(5)" onmouseenter="previewSpecItem(5)">
           <div>
             <div class="spec-card-head">
               <div class="spec-card-icon"><i class="fa-solid fa-briefcase"></i></div>
@@ -4521,7 +4506,7 @@
         </div>
 
         <!-- 07 -->
-        <div class="spec-card" data-spec-idx="6" onclick="selectSpecItem(6)" onmouseenter="previewSpecItem(6)">
+        <div class="spec-card" data-spec-idx="6" data-category="corporate" onclick="selectSpecItem(6)" onmouseenter="previewSpecItem(6)">
           <div>
             <div class="spec-card-head">
               <div class="spec-card-icon"><i class="fa-solid fa-dice"></i></div>
@@ -4539,7 +4524,7 @@
         </div>
 
         <!-- 08 -->
-        <div class="spec-card" data-spec-idx="7" onclick="selectSpecItem(7)" onmouseenter="previewSpecItem(7)">
+        <div class="spec-card" data-spec-idx="7" data-category="pcc" onclick="selectSpecItem(7)" onmouseenter="previewSpecItem(7)">
           <div>
             <div class="spec-card-head">
               <div class="spec-card-icon"><i class="fa-solid fa-building-columns"></i></div>
@@ -6072,55 +6057,85 @@
 
 
     // ============================================
-    // INTERACTIVE FORENSIC SPECIALIZATION HUB CONTROLLER
+    // EDITORIAL INK-AND-ROLL SPECIALIZATION SHOWCASE CONTROLLER
     // ============================================
     const specItems = [
       {
         tag: "Consular & Immigration Standard",
+        chip: "Archival Ink & Roll",
+        img: "images/pcc_hero.jpg",
+        category: "pcc",
         title: "Police Clearance Certificate (PCC)",
         desc: "Certified Consular Clearance for Immigration, Visas and PR"
       },
       {
         tag: "FBI CJIS Certified Format",
+        chip: "FD-258 Official Cards",
+        img: "images/slider_fingerprint.jpg",
+        category: "pcc",
         title: "FBI FD-258 Cards (USA)",
         desc: "Authentic FBI CJIS standard Fingerprinting and end-to-end seamless PCC process"
       },
       {
         tag: "Healthcare & IdentoGO Standards",
+        chip: "NCLEX & Medical Boards",
+        img: "images/about_forensic_heritage.jpg",
+        category: "licensing",
         title: "Medical, Physicians and Nursing Licenses",
         desc: "NCLEX, CGFNS and State Medical Board Clearances as per State standards and IdentoGo requirements"
       },
       {
         tag: "Sovereign Embassy Compliance",
+        chip: "25+ Global Consulates",
+        img: "images/slider_consular.jpg",
+        category: "pcc",
         title: "Visa & Sovereign Embassy Filings",
         desc: "Certified zero-smudge rolled impressions for 25+ nations"
       },
       {
         tag: "Global Employer Screening",
+        chip: "Background Vetting",
+        img: "images/about-us-new.jpeg",
+        category: "licensing",
         title: "Criminal Background Checks",
         desc: "Global Employer and Sovereign Security Clearance Vetting"
       },
       {
         tag: "U.S. SEC Rule 17f-2 Compliance",
+        chip: "Sterling Approved Stock",
+        img: "images/finra_hero.jpg",
+        category: "corporate",
         title: "FINRA US Corporate Licensing",
         desc: "Mandatory Financial Broker Dealer and Fintech Compliance according to the U.S. Securities and Exchange Commission (SEC) under Rule 17f-2 of the Securities Exchange Act of 1934."
       },
       {
         tag: "International Gaming Regulatory",
+        chip: "Gaming Board Standards",
+        img: "images/slider_fingerprint.jpg",
+        category: "corporate",
         title: "Gaming License Fingerprinting",
         desc: "We provide officially approved Fingerprinting that complies with the regulatory standards and specifications prescribed by the International Gaming Board."
       },
       {
         tag: "Global PR & Residency Filings",
+        chip: "USA, UK, CA, AU & UAE",
+        img: "images/slider_consular.jpg",
+        category: "pcc",
         title: "Immigration, Visas and PR",
         desc: "Certified Clearances for USA, UK, Canada, Australia, Singapore, Qatar, UAE and 25+ countries"
       }
     ];
 
     let activeSpecIdx = 0;
-    let specAutoPlaying = true;
+    let activeSpecFilter = 'all';
     let specAutoTimer = null;
     let specSwitchTimeout = null;
+
+    function getVisibleSpecIndices() {
+      return specItems
+        .map((item, i) => (activeSpecFilter === 'all' || item.category === activeSpecFilter ? i : -1))
+        .filter(i => i !== -1);
+    }
 
     function renderSpecSpotlight(idx) {
       const item = specItems[idx];
@@ -6135,6 +6150,8 @@
       const indexTag = document.getElementById('specIndexTag');
       const progressFill = document.getElementById('specProgressFill');
       const spotlightBox = document.getElementById('specSpotlightBox');
+      const spotImg = document.getElementById('specSpotImg');
+      const spotChip = document.getElementById('specSpotChip');
       const tagEl = document.getElementById('specActiveTag');
       const titleEl = document.getElementById('specActiveTitle');
       const descEl = document.getElementById('specActiveDesc');
@@ -6148,24 +6165,54 @@
 
       if (spotlightBox && titleEl && descEl && tagEl) {
         spotlightBox.classList.add('is-switching');
+        if (spotImg) spotImg.classList.add('is-fading');
         if (specSwitchTimeout) clearTimeout(specSwitchTimeout);
         specSwitchTimeout = setTimeout(() => {
           tagEl.innerHTML = '<i class="fa-solid fa-award"></i><span>' + item.tag + '</span>';
           titleEl.textContent = item.title;
           descEl.textContent = item.desc;
+          if (spotImg && spotImg.getAttribute('src') !== item.img) {
+            spotImg.setAttribute('src', item.img);
+            spotImg.setAttribute('alt', item.title);
+          }
+          if (spotChip) {
+            spotChip.innerHTML = '<i class="fa-solid fa-stamp"></i><span>' + item.chip + '</span>';
+          }
           spotlightBox.classList.remove('is-switching');
-        }, 120);
+          if (spotImg) spotImg.classList.remove('is-fading');
+        }, 140);
       }
     }
 
     function startSpecAutoCycle() {
       if (specAutoTimer) clearInterval(specAutoTimer);
-      if (!specAutoPlaying) return;
       specAutoTimer = setInterval(() => {
-        const nextIdx = (activeSpecIdx + 1) % specItems.length;
+        const visible = getVisibleSpecIndices();
+        if (!visible.length) return;
+        const pos = visible.indexOf(activeSpecIdx);
+        const nextIdx = visible[(pos + 1) % visible.length];
         renderSpecSpotlight(nextIdx);
-      }, 4200);
+      }, 4500);
     }
+
+    window.filterSpecCategory = function(cat, btnEl) {
+      activeSpecFilter = cat;
+      document.querySelectorAll('.spec-filter-btn').forEach(b => b.classList.remove('is-selected'));
+      if (btnEl) btnEl.classList.add('is-selected');
+
+      const cards = document.querySelectorAll('.spec-card');
+      cards.forEach((card, i) => {
+        const cardCat = card.getAttribute('data-category');
+        const matches = (cat === 'all' || cardCat === cat);
+        card.classList.toggle('is-hidden-filter', !matches);
+      });
+
+      const visible = getVisibleSpecIndices();
+      if (visible.length && !visible.includes(activeSpecIdx)) {
+        renderSpecSpotlight(visible[0]);
+      }
+      startSpecAutoCycle();
+    };
 
     window.selectSpecItem = function(idx) {
       renderSpecSpotlight(idx);
@@ -6179,32 +6226,21 @@
     };
 
     window.nextSpecItem = function() {
-      const nextIdx = (activeSpecIdx + 1) % specItems.length;
+      const visible = getVisibleSpecIndices();
+      if (!visible.length) return;
+      const pos = visible.indexOf(activeSpecIdx);
+      const nextIdx = visible[(pos + 1) % visible.length];
       renderSpecSpotlight(nextIdx);
       startSpecAutoCycle();
     };
 
     window.prevSpecItem = function() {
-      const prevIdx = (activeSpecIdx - 1 + specItems.length) % specItems.length;
+      const visible = getVisibleSpecIndices();
+      if (!visible.length) return;
+      const pos = visible.indexOf(activeSpecIdx);
+      const prevIdx = visible[(pos - 1 + visible.length) % visible.length];
       renderSpecSpotlight(prevIdx);
       startSpecAutoCycle();
-    };
-
-    window.toggleSpecAutoPlay = function() {
-      specAutoPlaying = !specAutoPlaying;
-      const btnIcon = document.querySelector('#specPlayPauseBtn i');
-      const laser = document.getElementById('specLaserSweep');
-      if (btnIcon) {
-        btnIcon.className = specAutoPlaying ? 'fa-solid fa-pause' : 'fa-solid fa-play';
-      }
-      if (laser) {
-        laser.style.animationPlayState = specAutoPlaying ? 'running' : 'paused';
-      }
-      if (specAutoPlaying) {
-        startSpecAutoCycle();
-      } else if (specAutoTimer) {
-        clearInterval(specAutoTimer);
-      }
     };
 
     window.bookActiveSpecialization = function() {
@@ -6220,7 +6256,7 @@
           if (specAutoTimer) clearInterval(specAutoTimer);
         });
         hubGrid.addEventListener('mouseleave', () => {
-          if (specAutoPlaying) startSpecAutoCycle();
+          startSpecAutoCycle();
         });
       }
     });
