@@ -174,7 +174,8 @@ $batchType     = clean_single_line($_POST['batch_type'] ?? '', 100);
 $crdNumber     = clean_single_line($_POST['crd_number'] ?? '', 60);
 $messageBody   = clean_multiline($_POST['message'] ?? '', 2500);
 
-if ($fullName === '' || mb_strlen($fullName) < 2) {
+$nameLen = function_exists('mb_strlen') ? mb_strlen($fullName, 'UTF-8') : strlen($fullName);
+if ($fullName === '' || $nameLen < 2) {
     respond(false, 'Please enter your full name.', 400, $sourcePage);
 }
 
@@ -451,9 +452,14 @@ function send_via_native_mail(string $subject, string $htmlBody, string $replyTo
     }
 
     $headerString = implode("\r\n", $headers);
-    $additionalParams = '-f ' . escapeshellarg(MAIL_FROM);
+    if (function_exists('escapeshellarg')) {
+        $additionalParams = '-f ' . escapeshellarg(MAIL_FROM);
+        if (@mail(MAIL_TO, $encodedSubject, $htmlBody, $headerString, $additionalParams)) {
+            return true;
+        }
+    }
 
-    return @mail(MAIL_TO, $encodedSubject, $htmlBody, $headerString, $additionalParams);
+    return @mail(MAIL_TO, $encodedSubject, $htmlBody, $headerString);
 }
 
 function send_via_phpmailer(
