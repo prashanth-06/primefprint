@@ -2635,26 +2635,32 @@
     <div class="booking-wrapper">
       <div class="service-booking-card">
         <div class="form-inner-content">
-          <form onsubmit="alert('Thank you! Your FINRA fingerprinting appointment has been scheduled. Our corporate desk will contact you via WhatsApp/call.'); return false;">
+          <form action="send_mail.php" method="POST" data-primefprint-form>
+            <input type="hidden" name="form_type" value="finra_booking">
+            <input type="hidden" name="source_page" value="service_finra.html">
+            <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+              <label for="finraWebsite">Website</label>
+              <input type="text" id="finraWebsite" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
             <div class="form-grid-2">
               <div class="form-field">
                 <label>Applicant Full Name *</label>
-                <input type="text" placeholder="e.g. Anand Varma" required>
+                <input type="text" name="full_name" placeholder="e.g. Anand Varma" required>
               </div>
               <div class="form-field">
                 <label>Phone / WhatsApp Number *</label>
-                <input type="tel" placeholder="+91 98765 43210" required>
+                <input type="tel" name="phone" placeholder="+91 98765 43210" required>
               </div>
             </div>
 
             <div class="form-grid-2">
               <div class="form-field">
                 <label>Corporate Employer / Firm Name *</label>
-                <input type="text" placeholder="e.g. US Financial Services Firm / Bank" required>
+                <input type="text" name="employer_name" placeholder="e.g. US Financial Services Firm / Bank" required>
               </div>
               <div class="form-field">
                 <label>Individual or Corporate Batch *</label>
-                <select required>
+                <select name="batch_type" required>
                   <option value="individual">Individual Appointment (1 Applicant)</option>
                   <option value="batch_small">Small Corporate Batch (2 - 5 Applicants)</option>
                   <option value="batch_large">Large Corporate Batch (5+ On-site)</option>
@@ -2665,13 +2671,16 @@
             <div class="form-grid-2">
               <div class="form-field">
                 <label>FINRA CRD Number (If Assigned)</label>
-                <input type="text" placeholder="e.g. 1234567 or leave blank">
+                <input type="text" name="crd_number" placeholder="e.g. 1234567 or leave blank">
               </div>
               <div class="form-field">
                 <label>Preferred Date &amp; Time Slot *</label>
-                <input type="datetime-local" required>
+                <input type="datetime-local" name="preferred_slot" required>
               </div>
             </div>
+
+            <div class="recaptcha-slot"></div>
+            <div class="form-status-msg" aria-live="polite" style="display:none;"></div>
 
             <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 16px; font-size: 16px;">
               <span>Confirm FINRA Appointment Slot</span>
@@ -3210,26 +3219,36 @@
         <p>Fill out the details below. Our senior forensic clearance officer will call you within 15 minutes.</p>
       </div>
 
-      <form onsubmit="handleModalSubmit(event)">
+      <form action="send_mail.php" method="POST" data-primefprint-form>
+        <input type="hidden" name="form_type" value="callback_modal">
+        <input type="hidden" name="source_page" value="service_finra.html">
+        <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+          <label for="modalWebsiteFinra">Website</label>
+          <input type="text" id="modalWebsiteFinra" name="website_url" tabindex="-1" autocomplete="off">
+        </div>
         <div class="form-field">
           <label>Your Full Name *</label>
-          <input type="text" placeholder="e.g. Anand R." required id="modalName">
+          <input type="text" name="full_name" placeholder="e.g. Anand R." required id="modalName">
         </div>
         <div class="form-field">
           <label>Phone / WhatsApp Number *</label>
-          <input type="tel" placeholder="+91 98765 43210" required id="modalPhone">
+          <input type="tel" name="phone" placeholder="+91 98765 43210" required id="modalPhone">
         </div>
         <div class="form-field">
           <label>Required Service *</label>
-          <select required id="modalService">
+          <select name="service" required id="modalService">
             <option value="pcc">Police Clearance Certificate (PCC)</option>
-            <option value="finra">FINRA Corporate Fingerprinting</option>
+            <option value="finra" selected>FINRA Corporate Fingerprinting</option>
+            <option value="licensing">FBI FD-258 / Medical / Gaming Licensing</option>
+            <option value="doorstep">Doorstep Fingerprinting Service (Across the Country)</option>
           </select>
         </div>
         <div class="form-field">
           <label>Target Country / Embassy</label>
-          <input type="text" placeholder="e.g. USA, Canada, Australia, UAE" required id="modalCountry">
+          <input type="text" name="country" placeholder="e.g. USA, Canada, Australia, UAE" required id="modalCountry">
         </div>
+        <div class="recaptcha-slot"></div>
+        <div class="form-status-msg" aria-live="polite" style="display:none;"></div>
         <button type="submit" class="btn-submit-lead" style="margin-top: 10px;">
           Confirm Callback Slot &rarr;
         </button>
@@ -3237,39 +3256,13 @@
     </div>
   </div>
 
+  <script src="js/form-mailer.js"></script>
   <script>
-    window.openEnquiryModal = function() {
-      const modal = document.getElementById('enquiryModal');
-      if (modal) {
-        modal.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-    };
-
-    window.closeEnquiryModal = function() {
-      const modal = document.getElementById('enquiryModal');
-      if (modal) {
-        modal.classList.remove('active');
-        document.body.style.overflow = 'auto';
-      }
-    };
-
-    window.handleOverlayClick = function(e) {
-      if (e.target && e.target.id === 'enquiryModal') {
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && typeof window.closeEnquiryModal === 'function') {
         window.closeEnquiryModal();
       }
-    };
-
-    window.handleModalSubmit = function(e) {
-      e.preventDefault();
-      const name = document.getElementById('modalName')?.value || '';
-      const phone = document.getElementById('modalPhone')?.value || '';
-      const service = document.getElementById('modalService')?.value || 'pcc';
-      const country = document.getElementById('modalCountry')?.value || '';
-      const text = `*New Callback Request*\nName: ${name}\nPhone: ${phone}\nService: ${service}\nTarget Country: ${country}`;
-      window.open(`https://wa.me/919441821998?text=${encodeURIComponent(text)}`, '_blank');
-      window.closeEnquiryModal();
-    };
+    });
   </script>
 
 </body>

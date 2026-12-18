@@ -5294,27 +5294,35 @@
         <h3 class="card-title">Send a Confidential Inquiry</h3>
         <p class="card-subtitle">Have a specialized case or corporate batch requirement? Leave your details below.</p>
 
-        <form onsubmit="alert('Message sent successfully! Our experts will contact you within 2 hours.'); return false;">
+        <form action="send_mail.php" method="POST" data-primefprint-form>
+          <input type="hidden" name="form_type" value="contact_inquiry">
+          <input type="hidden" name="source_page" value="index.html">
+          <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+            <label for="contactWebsite">Website</label>
+            <input type="text" id="contactWebsite" name="website_url" tabindex="-1" autocomplete="off">
+          </div>
           <div class="form-field">
             <label>Your Full Name</label>
-            <input type="text" placeholder="e.g. Ananya Sen" required>
+            <input type="text" name="full_name" placeholder="e.g. Ananya Sen" required>
           </div>
           <div class="form-field">
             <label>Email Address</label>
-            <input type="email" placeholder="name@domain.com" required>
+            <input type="email" name="email" placeholder="name@domain.com" required>
           </div>
           <div class="form-field">
             <label>Phone / WhatsApp Number</label>
-            <input type="tel" placeholder="+91 98765 43210" required>
+            <input type="tel" name="phone" placeholder="+91 98765 43210" required>
           </div>
           <div class="form-field">
             <label>Case Type / Country</label>
-            <input type="text" placeholder="e.g. USA FBI Check or Canada PCC" required>
+            <input type="text" name="country" placeholder="e.g. USA FBI Check or Canada PCC" required>
           </div>
           <div class="form-field">
             <label>Brief Message</label>
-            <textarea rows="3" placeholder="Tell us about your requirements or preferred time..." style="width: 100%; background: #f8fafc; border: 1px solid #cbd5e1; padding: 13px 16px; border-radius: 8px; color: var(--text-main); font-size: 14px; font-family: inherit; outline: none;"></textarea>
+            <textarea name="message" rows="3" placeholder="Tell us about your requirements or preferred time..." style="width: 100%; background: #f8fafc; border: 1px solid #cbd5e1; padding: 13px 16px; border-radius: 8px; color: var(--text-main); font-size: 14px; font-family: inherit; outline: none;"></textarea>
           </div>
+          <div class="recaptcha-slot"></div>
+          <div class="form-status-msg" aria-live="polite" style="display:none;"></div>
           <button type="submit" class="btn-submit-lead">
             Submit Consultation Request &rarr;
           </button>
@@ -5417,53 +5425,10 @@
     };
 
     // ============================================
-    // MODAL POPUP CONTROLLERS (GLOBAL FUNCTIONS)
+    // MODAL KEYBOARD ESCAPE HANDLER (Modal & form submission handled by js/form-mailer.js)
     // ============================================
-    window.openEnquiryModal = function(serviceHint) {
-      const modal = document.getElementById('enquiryModal');
-      const selectEl = document.getElementById('modalService');
-      if (selectEl && serviceHint) {
-        const lower = serviceHint.toLowerCase();
-        if (lower.includes('doorstep')) {
-          selectEl.value = 'doorstep';
-        } else if (lower.includes('finra')) {
-          selectEl.value = 'finra';
-        } else if (lower.includes('medical') || lower.includes('gaming') || lower.includes('criminal') || lower.includes('fbi')) {
-          selectEl.value = 'licensing';
-        } else {
-          selectEl.value = 'pcc';
-        }
-      }
-      if (modal) {
-        modal.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-    };
-
-    window.closeEnquiryModal = function() {
-      const modal = document.getElementById('enquiryModal');
-      if (modal) {
-        modal.classList.remove('active');
-        document.body.style.overflow = 'auto';
-      }
-    };
-
-    window.handleOverlayClick = function(e) {
-      if (e.target && e.target.id === 'enquiryModal') {
-        window.closeEnquiryModal();
-      }
-    };
-
-    window.handleModalSubmit = function(e) {
-      e.preventDefault();
-      const name = document.getElementById('modalName').value;
-      const phone = document.getElementById('modalPhone').value;
-      alert(`Thank you, ${name}! Your callback request has been prioritized. Our team will contact you on ${phone} shortly.`);
-      window.closeEnquiryModal();
-    };
-
     document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape') {
+      if (e.key === 'Escape' && typeof window.closeEnquiryModal === 'function') {
         window.closeEnquiryModal();
       }
     });
@@ -6321,18 +6286,24 @@
         <p>Fill out the details below. Our senior forensic clearance officer will call you within 15 minutes.</p>
       </div>
 
-      <form onsubmit="handleModalSubmit(event)">
+      <form action="send_mail.php" method="POST" data-primefprint-form>
+        <input type="hidden" name="form_type" value="callback_modal">
+        <input type="hidden" name="source_page" value="index.html">
+        <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+          <label for="modalWebsiteIndex">Website</label>
+          <input type="text" id="modalWebsiteIndex" name="website_url" tabindex="-1" autocomplete="off">
+        </div>
         <div class="form-field">
           <label>Your Full Name *</label>
-          <input type="text" placeholder="e.g. Anand R." required id="modalName">
+          <input type="text" name="full_name" placeholder="e.g. Anand R." required id="modalName">
         </div>
         <div class="form-field">
           <label>Phone / WhatsApp Number *</label>
-          <input type="tel" placeholder="+91 98765 43210" required id="modalPhone">
+          <input type="tel" name="phone" placeholder="+91 98765 43210" required id="modalPhone">
         </div>
         <div class="form-field">
           <label>Required Service *</label>
-          <select required id="modalService">
+          <select name="service" required id="modalService">
             <option value="pcc">Police Clearance Certificate (PCC)</option>
             <option value="finra">FINRA Corporate Fingerprinting</option>
             <option value="licensing">FBI FD-258 / Medical / Gaming Licensing</option>
@@ -6341,8 +6312,10 @@
         </div>
         <div class="form-field">
           <label>Target Country / Embassy</label>
-          <input type="text" placeholder="e.g. USA, Canada, Australia, UAE" required id="modalCountry">
+          <input type="text" name="country" placeholder="e.g. USA, Canada, Australia, UAE" required id="modalCountry">
         </div>
+        <div class="recaptcha-slot"></div>
+        <div class="form-status-msg" aria-live="polite" style="display:none;"></div>
         <button type="submit" class="btn-submit-lead" style="margin-top: 10px;">
           Confirm Callback Slot &rarr;
         </button>
@@ -6401,6 +6374,8 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <!-- PrimeFPrint Custom Physics Cursor & Text Animation Controller -->
   <script src="js/prime-cursor-anime.js"></script>
+  <!-- PrimeFPrint Unified PHP Form Mailer & reCAPTCHA Controller -->
+  <script src="js/form-mailer.js"></script>
 </body>
 </html>
 

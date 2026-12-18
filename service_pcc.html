@@ -3245,27 +3245,33 @@
     <div class="booking-wrapper">
       <div class="service-booking-card">
         <div class="form-inner-content">
-          <form
-            onsubmit="alert('Thank you! Your PCC appointment request has been submitted. Our consular desk will contact you via WhatsApp/call within 15 minutes.'); return false;">
+          <form action="send_mail.php" method="POST" data-primefprint-form>
+            <input type="hidden" name="form_type" value="pcc_booking">
+            <input type="hidden" name="source_page" value="service_pcc.html">
+            <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+              <label for="pccWebsite">Website</label>
+              <input type="text" id="pccWebsite" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
             <div class="form-grid-2">
               <div class="form-field">
                 <label>Full Name *</label>
-                <input type="text" placeholder="e.g. Rahul Sharma" required>
+                <input type="text" name="full_name" placeholder="e.g. Rahul Sharma" required>
               </div>
               <div class="form-field">
                 <label>Mobile / WhatsApp Number *</label>
-                <input type="tel" placeholder="+91 98765 43210" required>
+                <input type="tel" name="phone" placeholder="+91 98765 43210" required>
               </div>
             </div>
 
             <div class="form-grid-2">
               <div class="form-field">
-                <label>Destination Country *</label>\n <input type="text" id="pccDestinationCountry"
+                <label>Destination Country *</label>
+                <input type="text" id="pccDestinationCountry" name="country"
                   placeholder="e.g. USA, Canada, Australia, Singapore, UAE" required>
               </div>
               <div class="form-field">
                 <label>PCC Purpose *</label>
-                <select required>
+                <select name="purpose" required>
                   <option value="">Select Purpose...</option>
                   <option value="immigration">Immigration / Permanent Residency (PR)</option>
                   <option value="employment">Employment Abroad / Work Permit</option>
@@ -3278,14 +3284,17 @@
 
             <div class="form-field">
               <label>Preferred Date &amp; Time Slot *</label>
-              <input type="datetime-local" required>
+              <input type="datetime-local" name="preferred_slot" required>
             </div>
 
             <div class="form-field">
               <label>Additional Notes / Form Requirements (Optional)</label>
-              <textarea rows="2"
+              <textarea name="message" rows="2"
                 placeholder="Mention if you require FBI FD-258, Canadian RCMP, or specific consular cards..."></textarea>
             </div>
+
+            <div class="recaptcha-slot"></div>
+            <div class="form-status-msg" aria-live="polite" style="display:none;"></div>
 
             <button type="submit" class="btn-primary"
               style="width: 100%; justify-content: center; padding: 16px; font-size: 16px;">
@@ -3814,26 +3823,36 @@
         <p>Fill out the details below. Our senior forensic clearance officer will call you within 15 minutes.</p>
       </div>
 
-      <form onsubmit="handleModalSubmit(event)">
+      <form action="send_mail.php" method="POST" data-primefprint-form>
+        <input type="hidden" name="form_type" value="callback_modal">
+        <input type="hidden" name="source_page" value="service_pcc.html">
+        <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+          <label for="modalWebsitePcc">Website</label>
+          <input type="text" id="modalWebsitePcc" name="website_url" tabindex="-1" autocomplete="off">
+        </div>
         <div class="form-field">
           <label>Your Full Name *</label>
-          <input type="text" placeholder="e.g. Anand R." required id="modalName">
+          <input type="text" name="full_name" placeholder="e.g. Anand R." required id="modalName">
         </div>
         <div class="form-field">
           <label>Phone / WhatsApp Number *</label>
-          <input type="tel" placeholder="+91 98765 43210" required id="modalPhone">
+          <input type="tel" name="phone" placeholder="+91 98765 43210" required id="modalPhone">
         </div>
         <div class="form-field">
           <label>Required Service *</label>
-          <select required id="modalService">
-            <option value="pcc">Police Clearance Certificate (PCC)</option>
+          <select name="service" required id="modalService">
+            <option value="pcc" selected>Police Clearance Certificate (PCC)</option>
             <option value="finra">FINRA Corporate Fingerprinting</option>
+            <option value="licensing">FBI FD-258 / Medical / Gaming Licensing</option>
+            <option value="doorstep">Doorstep Fingerprinting Service (Across the Country)</option>
           </select>
         </div>
         <div class="form-field">
           <label>Target Country / Embassy</label>
-          <input type="text" placeholder="e.g. USA, Canada, Australia, UAE" required id="modalCountry">
+          <input type="text" name="country" placeholder="e.g. USA, Canada, Australia, UAE" required id="modalCountry">
         </div>
+        <div class="recaptcha-slot"></div>
+        <div class="form-status-msg" aria-live="polite" style="display:none;"></div>
         <button type="submit" class="btn-submit-lead" style="margin-top: 10px;">
           Confirm Callback Slot &rarr;
         </button>
@@ -3841,39 +3860,13 @@
     </div>
   </div>
 
+  <script src="js/form-mailer.js"></script>
   <script>
-    window.openEnquiryModal = function () {
-      const modal = document.getElementById('enquiryModal');
-      if (modal) {
-        modal.classList.add('active');
-        document.body.style.overflow = 'hidden';
-      }
-    };
-
-    window.closeEnquiryModal = function () {
-      const modal = document.getElementById('enquiryModal');
-      if (modal) {
-        modal.classList.remove('active');
-        document.body.style.overflow = 'auto';
-      }
-    };
-
-    window.handleOverlayClick = function (e) {
-      if (e.target && e.target.id === 'enquiryModal') {
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && typeof window.closeEnquiryModal === 'function') {
         window.closeEnquiryModal();
       }
-    };
-
-    window.handleModalSubmit = function (e) {
-      e.preventDefault();
-      const name = document.getElementById('modalName')?.value || '';
-      const phone = document.getElementById('modalPhone')?.value || '';
-      const service = document.getElementById('modalService')?.value || 'pcc';
-      const country = document.getElementById('modalCountry')?.value || '';
-      const text = `*New Callback Request*\nName: ${name}\nPhone: ${phone}\nService: ${service}\nTarget Country: ${country}`;
-      window.open(`https://wa.me/919441821998?text=${encodeURIComponent(text)}`, '_blank');
-      window.closeEnquiryModal();
-    };
+    });
   </script>
 
 </body>
